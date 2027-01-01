@@ -62,3 +62,31 @@ Upload the original exports (and, if possible, the citation-manager merged libra
 
 ## Reporting limitation
 This is a single-author review. Search execution, screening, and risk-of-bias judgments must be transparently reported as performed by one reviewer; do not claim independent duplicate screening. If feasible, a second person may verify a sample prospectively, but that must be recorded only if it actually occurs.
+
+
+## Access-independent search strategy (adopted when subscription databases are unavailable)
+
+If Scopus and Web of Science institutional access is unavailable, do not imply that those databases were searched. Use a transparent, reproducible multi-source strategy based on openly accessible scholarly indexes and publisher platforms. Report exact sources, interfaces/API versions, search dates, complete queries, filters, retrieval limits, and actual record counts. This is an openly reproducible systematic search, not a Scopus- or Web of Science-indexed search.
+
+### Core sources
+1. **OpenAlex Works API** — primary broad bibliographic discovery source; search titles, abstracts and keywords; filter publication dates 2019-01-01 through 2026-12-30; retain exact query URL, retrieval timestamp, result count and raw JSON/CSV. Documentation: https://help.openalex.org/api/searching/ and https://help.openalex.org/api/filtering/.
+2. **Crossref REST API** — complementary DOI and publisher-deposited metadata source; run separate bibliographic searches and preserve raw JSON and request URLs. Coverage depends on publisher deposits and abstracts are not present for every record. Documentation: https://www.crossref.org/documentation/retrieve-metadata/rest-api/.
+3. **Publisher-native search** — IEEE Xplore, ScienceDirect and SpringerLink public search pages; record exact query/date/result count and export metadata where permitted. Do not claim access to subscription-only full text if unavailable.
+4. **Google Scholar** — supplementary discovery and citation chasing only; record exact query, date, result cap and number actually screened, not approximate hit counts.
+5. **Backward/forward citation searching** — record each seed paper, platform, date and newly identified records.
+
+### Separate query families
+- (NetFlow OR network flow OR IPFIX) AND (intrusion detection OR network intrusion detection)
+- (flow-based OR network flows) AND (feature selection OR feature engineering OR feature extraction)
+- (NetFlow OR network flow) AND (data leakage OR dataset quality OR label noise OR generalization OR cross-dataset OR temporal)
+- (flow-to-image OR network traffic image OR image-based network intrusion detection) AND (flow OR NetFlow)
+
+For OpenAlex, preserve exact parameters, publication-date filters, page size, selected fields and pagination. Deduplicate by OpenAlex ID and DOI, then normalized title/year. For Crossref, run separate bibliographic queries for NetFlow intrusion detection feature selection; network flow intrusion detection dataset quality; flow-based intrusion detection generalization/temporal evaluation; and network traffic flow image intrusion detection. Verify publication dates on publisher pages.
+
+### Evidence and reporting rules
+- Discovery metadata is not evidence of eligibility or reported results. Verify methodological and numerical claims against full text, author manuscript or accepted manuscript.
+- If full text cannot be retrieved, classify as awaiting full text or exclude with a documented reason; do not infer methods/results from abstracts.
+- OpenAlex and Crossref overlap and are not independent populations; report source-specific yields and deduplication transparently.
+- Search dates are actual execution dates; never backdate or fabricate Scopus/WoS counts or exports.
+- PRISMA must name the sources actually searched (OpenAlex, Crossref, publisher platforms, Google Scholar and citation searching) and use counts computed from raw records.
+- Store raw exports under data/raw_search/, with separate merged master records and duplicate log. Re-run searches immediately before submission.
