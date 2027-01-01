@@ -5,13 +5,13 @@
 
 | Study | Study design / datasets | Main feature or evaluation focus | Main evidence | Principal caveat |
 |---|---|---|---|---|
-| Sarhan, Layeghy & Portmann (2021), arXiv:2108.12732 | Feature analysis across UNSW-NB15, ToN-IoT, CSE-CIC-IDS2018 and NetFlow variants | Chi-square, Information Gain, correlation; feature subset size; removal of IPs, ports, IDs and timestamps | Feature ranking varies by dataset/selector; selected subsets sometimes approach full-set performance; TTL-derived features may capture dataset topology artifacts | Preprint status; random split; preprocessing/selection order not fully clear; no temporal/cross-dataset transfer |
+| Komisarek et al. (2021), *Entropy* 23(11), 1532 | Five NetFlow datasets: NF-UNSW-NB15, NF-BoT-IoT, NF-CSE-CIC-IDS2018, NF-UQ-NIDS, NF-ToN-IoT | Chi-square, RF importance, LASSO; IPs/ports excluded; common 10-feature subset | Reports compact feature set and limited gains beyond small balanced samples | Feature-selection order vs split unclear; 500 vs 2,000 sample threshold discrepancy; balanced 50:50 subsets; no temporal or explicit cross-dataset transfer test |\n| Sarhan, Layeghy & Portmann (2021), arXiv:2108.12732 | Feature analysis across UNSW-NB15, ToN-IoT, CSE-CIC-IDS2018 and NetFlow variants | Chi-square, Information Gain, correlation; feature subset size; removal of IPs, ports, IDs and timestamps | Feature ranking varies by dataset/selector; selected subsets sometimes approach full-set performance; TTL-derived features may capture dataset topology artifacts | Preprint status; random split; preprocessing/selection order not fully clear; no temporal/cross-dataset transfer |
 | Ha Thanh (2026), TAN-IDS, PLOS ONE 21(4), e0346801 | Two-domain framework: UNSW-NB15 NetFlow and NF-CSE-CIC-IDS2018 | Shared 8-D NetFlow interface; in-domain, cross-domain, mixed-domain, 5% target-label fine-tuning | High in-domain macro-F1 contrasts with cross-domain degradation; some models collapse to zero attack recall; mixed training and fine-tuning often improve results | Only two datasets; binary labels; numeric ports retained; fixed random splits; single runs/no CIs |
 | Schraven, Windmann & Niggemann (2026), ICISSP, DOI 10.5220/0014463900004061 | MAWILab v1.1-derived multi-year real backbone traffic | Time-respecting evaluation, long-horizon temporal drift, nAUT | Models degrade on future years; 2–3 year training windows offer a useful benchmark-specific trade-off | Inherited MAWILab label uncertainty; binary framing; one underlying annotation ecosystem; verify pipeline details for feature leakage |\n| Awad et al. (2022), *Sensors* 22(16), 6164 | NF-ToN-IoT-v2, 16.94M reported flows | RF feature importance, Pearson correlation, IQR, 13 binary / 17 multiclass features | Reported binary F1=1.00 and weighted multiclass F1=0.98; RF MITM F1=0.59 | IPv4 addresses retained as integer features; preprocessing/split order unclear; record-count inconsistency (16.94M vs 4.42M); no cross-dataset/temporal validation |
 
 ## Cross-study synthesis
 
-1. **Feature utility is contextual.** The Sarhan study indicates that feature rankings and useful subset sizes vary by dataset and selector; a universal feature ranking should not be assumed.
+1. **Feature utility is contextual.** Komisarek et al. identify a compact ten-feature subset across five NetFlow datasets, but also report inconsistent sample-size thresholds (about 500 versus 2,000) and an apparent inconsistency in the final feature list. These details should be treated as reporting uncertainty, not harmonized by assumption.  The Sarhan study indicates that feature rankings and useful subset sizes vary by dataset and selector; a universal feature ranking should not be assumed.
 2. **Dataset reliability and deployment validity are coupled.** Dataset-specific artifacts (e.g., TTL/topology dependence) can produce apparently strong results without proving robust detection behavior.
 3. **Random in-dataset testing is insufficient for deployment claims.** TAN-IDS shows marked cross-dataset performance degradation despite high in-dataset scores.
 4. **Temporal drift is a distinct generalization axis.** MAWIFlow evaluates future-time performance, which is not interchangeable with cross-dataset transfer.
@@ -28,7 +28,7 @@
 
 ## Study records
 
-- `data/studies/SARHAN-2021-feature-analysis.md`
+- `data/studies/KOMISAREK-2021-netflow-feature-processing.md`\n- `data/studies/SARHAN-2021-feature-analysis.md`
 - `data/studies/HATHANH-2026-TANIDS.md`
 - `data/studies/SCHRAVEN-2026-MAWIFLOW.md`\n- `data/studies/AWAD-2022-nf-ton-iot-v2.md`
 
