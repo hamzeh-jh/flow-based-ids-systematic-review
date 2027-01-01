@@ -29,8 +29,8 @@ START = "2019-01-01"
 END = "2026-12-30"
 OPENALEX_KEY = os.getenv("OPENALEX_API_KEY", "").strip()
 CROSSREF_MAILTO = os.getenv("CROSSREF_MAILTO", "").strip()
-MAX_OPENALEX_PAGES = 5  # relevance-ranked discovery cap per query; not exhaustive
-MAX_CROSSREF_PAGES = 3  # relevance-ranked discovery cap per query; not exhaustive
+MAX_OPENALEX_PAGES = 2  # relevance-ranked discovery cap per query; not exhaustive
+MAX_CROSSREF_PAGES = 1  # relevance-ranked discovery cap per query; not exhaustive
 
 QUERY_FAMILIES = [
     ("netflow_ids", '"NetFlow" intrusion detection'),
@@ -141,7 +141,7 @@ def harvest_crossref(log_rows, master_rows):
             params = {
                 "query.bibliographic": query,
                 "filter": f"from-pub-date:{START},until-pub-date:{END}",
-                "rows": "1000",
+                "rows": "200",
                 "cursor": cursor,
             }
             if CROSSREF_MAILTO:
