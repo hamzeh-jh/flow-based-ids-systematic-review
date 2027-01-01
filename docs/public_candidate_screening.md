@@ -30,10 +30,10 @@
 
 ## Preliminary disposition
 
-- **Unique provisional includes:** 11 candidates (excluding the already-recorded Time Matters paper).
-- **Hold pending full-text provenance:** 3 candidates (feature selection/normalization; Talukder; Bag2image).
+- **Unique provisional includes:** 14 candidates (excluding the already-recorded Time Matters paper).
+- **Hold pending full-text provenance/metadata:** 5 candidates (feature selection/normalization; Talukder; Bag2image; eX-NIDS; FSG-NID).
 - **Already represented duplicate:** 1 candidate (Time Matters); do not count it again.
-- These categories account for the 15 candidate rows in this discovery batch; they are not the final review inclusion count.
+- These categories account for the 20 candidate rows screened in the public-candidate register at this stage; they are not the final review inclusion count.
 - **Not yet a final included-study count:** the above dispositions are candidate-level triage, not the PRISMA included set. Formal database exports, deduplication, full-text eligibility and extraction remain outstanding.
 
 ## Screening cautions
