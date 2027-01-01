@@ -207,7 +207,7 @@
           "date-time": "2024-05-12T16:58:58Z",
           "timestamp": 1715533138000
         },
-        "score": 4.444628,
+        "score": 4.44463,
         "resource": {
           "primary": {
             "URL": "https://www.ahajournals.org/doi/10.1161/01.HYP.0000154363.70993.2b"
@@ -653,7 +653,7 @@
           "date-time": "2026-08-16T16:15:04Z",
           "timestamp": 1786896904000
         },
-        "score": 6.3469806,
+        "score": 6.349941,
         "resource": {
           "primary": {
             "URL": "https://www.ssrn.com/abstract=39082"
@@ -1263,7 +1263,7 @@
           "date-time": "2026-08-11T10:31:38Z",
           "timestamp": 1786444298000
         },
-        "score": 14.829867,
+        "score": 14.821344,
         "resource": {
           "primary": {
             "URL": "https://www.ssrn.com/abstract=310161"
@@ -1420,7 +1420,7 @@
           "date-time": "2020-08-04T18:51:07Z",
           "timestamp": 1596567067000
         },
-        "score": 3.7097168,
+        "score": 3.7073243,
         "resource": {
           "primary": {
             "URL": "https://iopscience.iop.org/article/10.1149/1.2132814"
@@ -1537,7 +1537,7 @@
           "date-time": "2021-10-19T06:27:18Z",
           "timestamp": 1634624838000
         },
-        "score": 18.434109,
+        "score": 18.443214,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0700001/abs/"
@@ -1704,7 +1704,7 @@
           "date-time": "2025-09-11T19:19:39Z",
           "timestamp": 1757618379000
         },
-        "score": 3.9606528,
+        "score": 3.9606419,
         "resource": {
           "primary": {
             "URL": "https://apsjournals.apsnet.org/doi/10.1094/Phyto-84-456"
@@ -1829,7 +1829,7 @@
           "date-time": "2021-10-19T06:19:30Z",
           "timestamp": 1634624370000
         },
-        "score": 17.186516,
+        "score": 17.186264,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0700056/abs/"
@@ -1925,7 +1925,7 @@
           "date-time": "2021-10-19T06:52:29Z",
           "timestamp": 1634626349000
         },
-        "score": 18.428421,
+        "score": 18.428423,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0700069/abs/"
@@ -2021,7 +2021,7 @@
           "date-time": "2021-10-19T06:51:16Z",
           "timestamp": 1634626276000
         },
-        "score": 18.43389,
+        "score": 18.433891,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0700084/abs/"
@@ -2117,7 +2117,7 @@
           "date-time": "2021-10-19T07:04:45Z",
           "timestamp": 1634627085000
         },
-        "score": 18.115051,
+        "score": 18.118614,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0700094/abs/"
@@ -2213,7 +2213,7 @@
           "date-time": "2021-10-20T21:55:17Z",
           "timestamp": 1634766917000
         },
-        "score": 17.514606,
+        "score": 17.523186,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0700144/abs/"
@@ -2309,7 +2309,7 @@
           "date-time": "2021-10-20T21:56:15Z",
           "timestamp": 1634766975000
         },
-        "score": 18.64878,
+        "score": 18.662899,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0700159/abs/"
@@ -2405,7 +2405,7 @@
           "date-time": "2021-10-19T06:18:19Z",
           "timestamp": 1634624299000
         },
-        "score": 18.099756,
+        "score": 18.14553,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0800006/abs/"
@@ -2501,7 +2501,7 @@
           "date-time": "2021-10-19T06:10:31Z",
           "timestamp": 1634623831000
         },
-        "score": 17.780233,
+        "score": 17.789036,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0800038/abs/"
@@ -2618,7 +2618,7 @@
           "date-time": "2023-12-07T16:12:07Z",
           "timestamp": 1701965527000
         },
-        "score": 6.5625916,
+        "score": 6.5571637,
         "resource": {
           "primary": {
             "URL": "https://goldbook.iupac.org/terms/view/C01385"
@@ -2740,7 +2740,7 @@
           "date-time": "2023-12-07T15:58:07Z",
           "timestamp": 1701964687000
         },
-        "score": 7.0186467,
+        "score": 7.017315,
         "resource": {
           "primary": {
             "URL": "https://goldbook.iupac.org/terms/view/P04820"
@@ -3216,7 +3216,7 @@
           "date-time": "2022-01-12T11:34:38Z",
           "timestamp": 1641987278000
         },
-        "score": 7.246317,
+        "score": 7.247426,
         "resource": {
           "primary": {
             "URL": "https://ieeexplore.ieee.org/document/4752823/"
@@ -3409,7 +3409,7 @@
           "date-time": "2025-11-18T11:00:40Z",
           "timestamp": 1763463640000
         },
-        "score": 5.315159,
+        "score": 5.311307,
         "resource": {
           "primary": {
             "URL": "https://aott.org.tr/index.php/pub/article/view/2236"
@@ -3531,7 +3531,7 @@
           "date-time": "2021-10-19T06:54:51Z",
           "timestamp": 1634626491000
         },
-        "score": 17.186516,
+        "score": 17.186264,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0900040/abs/"
@@ -3627,7 +3627,7 @@
           "date-time": "2021-10-20T21:57:00Z",
           "timestamp": 1634767020000
         },
-        "score": 6.674234,
+        "score": 6.6583605,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a0900091/abs/"
@@ -3989,7 +3989,7 @@
           "date-time": "2025-02-13T21:01:15Z",
           "timestamp": 1739480475000
         },
-        "score": 4.9877634,
+        "score": 4.987766,
         "resource": {
           "primary": {
             "URL": "https://link.springer.com/10.1142/S1402925109000406"
@@ -4104,7 +4104,7 @@
           "date-time": "2020-07-09T08:38:57Z",
           "timestamp": 1594283937000
         },
-        "score": 6.249853,
+        "score": 6.248395,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781134453856"
@@ -4503,7 +4503,7 @@
           "date-time": "2019-04-30T06:15:13Z",
           "timestamp": 1556604913000
         },
-        "score": 6.357988,
+        "score": 6.357992,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781420033823"
@@ -4717,7 +4717,7 @@
           "date-time": "2019-04-30T06:11:06Z",
           "timestamp": 1556604666000
         },
-        "score": 3.9211414,
+        "score": 3.9244854,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781420050035"
@@ -4885,7 +4885,7 @@
           "date-time": "2019-10-08T02:12:16Z",
           "timestamp": 1570500736000
         },
-        "score": 4.035942,
+        "score": 4.0356283,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781420049947"
@@ -5048,7 +5048,7 @@
           "date-time": "2021-01-14T23:28:22Z",
           "timestamp": 1610666902000
         },
-        "score": 4.662925,
+        "score": 4.6629176,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781420050059"
@@ -5217,7 +5217,7 @@
           "date-time": "2021-01-10T23:58:13Z",
           "timestamp": 1610323093000
         },
-        "score": 4.4464774,
+        "score": 4.4464784,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781439858172"
@@ -5596,7 +5596,7 @@
           "date-time": "2025-02-13T21:01:22Z",
           "timestamp": 1739480482000
         },
-        "score": 5.1539316,
+        "score": 5.1539345,
         "resource": {
           "primary": {
             "URL": "https://link.springer.com/10.1142/S1402925110000544"
@@ -5713,7 +5713,7 @@
           "date-time": "2021-10-20T18:56:33Z",
           "timestamp": 1634756193000
         },
-        "score": 4.6593933,
+        "score": 4.659396,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a1000059/abs/"
@@ -5807,7 +5807,7 @@
           "date-time": "2021-01-10T23:35:01Z",
           "timestamp": 1610321701000
         },
-        "score": 4.6706514,
+        "score": 4.6706543,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781420049893"
@@ -5969,7 +5969,7 @@
           "date-time": "2021-10-20T19:29:29Z",
           "timestamp": 1634758169000
         },
-        "score": 4.7485714,
+        "score": 4.746642,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a1000121/abs/"
@@ -6151,7 +6151,7 @@
           "date-time": "2022-06-13T20:57:04Z",
           "timestamp": 1655153824000
         },
-        "score": 2.8539162,
+        "score": 2.8535957,
         "resource": {
           "primary": {
             "URL": "https://ieeexplore.ieee.org/document/5685598/"
@@ -6257,7 +6257,7 @@
           "date-time": "2021-10-20T20:23:41Z",
           "timestamp": 1634761421000
         },
-        "score": 4.6643963,
+        "score": 4.6724253,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a1100044/abs/"
@@ -6459,7 +6459,7 @@
           "date-time": "2026-02-28T17:53:37Z",
           "timestamp": 1772301217000
         },
-        "score": 2.918676,
+        "score": 2.9183283,
         "resource": {
           "primary": {
             "URL": "https://pub.iapchem.org/ojs/index.php/JESE/article/view/55"
@@ -6694,7 +6694,7 @@
           "date-time": "2026-02-28T17:53:24Z",
           "timestamp": 1772301204000
         },
-        "score": 3.043672,
+        "score": 3.0436726,
         "resource": {
           "primary": {
             "URL": "https://pub.iapchem.org/ojs/index.php/JESE/article/view/54"
@@ -6869,7 +6869,7 @@
           "date-time": "2026-03-01T17:53:26Z",
           "timestamp": 1772387606000
         },
-        "score": 3.1832724,
+        "score": 3.1836543,
         "resource": {
           "primary": {
             "URL": "https://pub.iapchem.org/ojs/index.php/JESE/article/view/51"
@@ -7080,7 +7080,7 @@
           "date-time": "2026-03-01T17:54:16Z",
           "timestamp": 1772387656000
         },
-        "score": 3.1196318,
+        "score": 3.1192713,
         "resource": {
           "primary": {
             "URL": "https://pub.iapchem.org/ojs/index.php/JESE/article/view/53"
@@ -7303,7 +7303,7 @@
           "date-time": "2026-03-01T17:53:53Z",
           "timestamp": 1772387633000
         },
-        "score": 3.0413928,
+        "score": 3.0412722,
         "resource": {
           "primary": {
             "URL": "https://pub.iapchem.org/ojs/index.php/JESE/article/view/52"
@@ -7759,7 +7759,7 @@
           "date-time": "2025-02-13T21:02:13Z",
           "timestamp": 1739480533000
         },
-        "score": 6.4611955,
+        "score": 6.4671144,
         "resource": {
           "primary": {
             "URL": "https://link.springer.com/10.1142/S1402925111001532"
@@ -7876,7 +7876,7 @@
           "date-time": "2021-10-20T20:20:56Z",
           "timestamp": 1634761256000
         },
-        "score": 6.791159,
+        "score": 6.7928224,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.caredit.a1100126/abs/"
@@ -8489,7 +8489,7 @@
           "date-time": "2026-08-11T09:48:22Z",
           "timestamp": 1786441702000
         },
-        "score": 5.5289397,
+        "score": 5.530316,
         "resource": {
           "primary": {
             "URL": "https://www.ssrn.com/abstract=843544"
@@ -8916,7 +8916,7 @@
           "date-time": "2026-08-11T13:08:09Z",
           "timestamp": 1786453689000
         },
-        "score": 5.878835,
+        "score": 5.878329,
         "resource": {
           "primary": {
             "URL": "https://www.ssrn.com/abstract=1013270"
@@ -9189,7 +9189,7 @@
           "date-time": "2026-08-11T16:00:20Z",
           "timestamp": 1786464020000
         },
-        "score": 7.904051,
+        "score": 7.9036655,
         "resource": {
           "primary": {
             "URL": "https://www.ssrn.com/abstract=1483531"
@@ -9328,7 +9328,7 @@
           "date-time": "2026-03-04T19:06:26Z",
           "timestamp": 1772651186000
         },
-        "score": 5.4300675,
+        "score": 5.4301124,
         "resource": {
           "primary": {
             "URL": "https://urologyresearchandpractice.org/index.php/pub/article/view/2624"
@@ -9519,7 +9519,7 @@
           "date-time": "2026-08-12T09:52:35Z",
           "timestamp": 1786528355000
         },
-        "score": 6.678651,
+        "score": 6.6772027,
         "resource": {
           "primary": {
             "URL": "https://www.ssrn.com/abstract=1748633"
@@ -9841,7 +9841,7 @@
           "date-time": "2026-08-12T11:48:33Z",
           "timestamp": 1786535313000
         },
-        "score": 3.7671673,
+        "score": 3.7671676,
         "resource": {
           "primary": {
             "URL": "https://www.ssrn.com/abstract=1753014"
@@ -10142,7 +10142,7 @@
           "date-time": "2021-04-03T10:34:29Z",
           "timestamp": 1617446069000
         },
-        "score": 5.288722,
+        "score": 5.2887254,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781136225468/chapters/10.1201/b12348-23"
@@ -10306,7 +10306,7 @@
           "date-time": "2021-04-03T10:34:31Z",
           "timestamp": 1617446071000
         },
-        "score": 5.2238,
+        "score": 5.2226334,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781136225468/chapters/10.1201/b12348-24"
@@ -10494,7 +10494,7 @@
           "date-time": "2021-04-03T10:34:33Z",
           "timestamp": 1617446073000
         },
-        "score": 4.813033,
+        "score": 4.813592,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781136225468/chapters/10.1201/b12348-25"
@@ -10672,7 +10672,7 @@
           "date-time": "2026-03-04T18:58:45Z",
           "timestamp": 1772650725000
         },
-        "score": 4.3660073,
+        "score": 4.3660083,
         "resource": {
           "primary": {
             "URL": "https://urologyresearchandpractice.org/index.php/pub/article/view/2678"
@@ -10978,7 +10978,7 @@
           "date-time": "2023-10-26T05:12:57Z",
           "timestamp": 1698297177000
         },
-        "score": 4.496133,
+        "score": 4.4961333,
         "resource": {
           "primary": {
             "URL": "https://www.tandfonline.com/doi/full/10.1080/15435075.2012.738451"
@@ -11392,7 +11392,7 @@
           "date-time": "2026-05-16T08:08:08Z",
           "timestamp": 1778918888000
         },
-        "score": 15.677004,
+        "score": 15.677005,
         "resource": {
           "primary": {
             "URL": "https://onlinelibrary.wiley.com/doi/10.1002/9781405198431.wbeal0559"
@@ -11579,7 +11579,7 @@
           "date-time": "2023-08-02T17:15:28Z",
           "timestamp": 1690996528000
         },
-        "score": 4.408201,
+        "score": 4.4087834,
         "resource": {
           "primary": {
             "URL": "http://www.auajournals.org/doi/10.1016/j.juro.2013.01.022"
@@ -12274,7 +12274,7 @@
           "date-time": "2026-09-23T21:05:16Z",
           "timestamp": 1790197516000
         },
-        "score": 4.663896,
+        "score": 4.66848,
         "resource": {
           "primary": {
             "URL": "https://indianjournals.com/article/ijaritac-3-1-002"
@@ -12521,7 +12521,7 @@
           "date-time": "2025-02-13T20:57:58Z",
           "timestamp": 1739480278000
         },
-        "score": 5.510635,
+        "score": 5.5106354,
         "resource": {
           "primary": {
             "URL": "https://link.springer.com/10.1080/14029251.2013.792467"
@@ -12648,7 +12648,7 @@
           "date-time": "2020-04-24T12:12:29Z",
           "timestamp": 1587730349000
         },
-        "score": 8.013446,
+        "score": 8.012053,
         "resource": {
           "primary": {
             "URL": "https://www.taylorfrancis.com/books/9781420020403/chapters/10.1201/b14282-19"
@@ -12850,7 +12850,7 @@
           "date-time": "2026-12-22T20:43:38Z",
           "timestamp": 1797972218000
         },
-        "score": 4.046295,
+        "score": 4.046269,
         "resource": {
           "primary": {
             "URL": "https://www.banglajol.info/index.php/BJVM/article/view/13472"
@@ -13054,7 +13054,7 @@
           "date-time": "2026-03-23T16:06:05Z",
           "timestamp": 1774281965000
         },
-        "score": 5.8396854,
+        "score": 5.8358736,
         "resource": {
           "primary": {
             "URL": "https://traffic2.fpz.hr/index.php/PROMTT/article/view/2418"
@@ -13233,7 +13233,7 @@
           "date-time": "2024-08-02T14:57:03Z",
           "timestamp": 1722610623000
         },
-        "score": 4.4560976,
+        "score": 4.456816,
         "resource": {
           "primary": {
             "URL": "https://cuhso.uct.cl/index.php/CUHSO/article/view/338"
@@ -13539,7 +13539,7 @@
           "date-time": "2026-08-11T01:40:05Z",
           "timestamp": 1786412405000
         },
-        "score": 4.504618,
+        "score": 4.5059094,
         "resource": {
           "primary": {
             "URL": "https://tallerdeletras.letras.uc.cl/index.php/cdi/article/view/22277"
@@ -13762,7 +13762,7 @@
           "date-time": "2024-03-13T19:49:32Z",
           "timestamp": 1710359372000
         },
-        "score": 4.1330986,
+        "score": 4.133099,
         "resource": {
           "primary": {
             "URL": "https://ieeexplore.ieee.org/document/6637013/"
@@ -13981,7 +13981,7 @@
           "date-time": "2019-01-09T05:05:45Z",
           "timestamp": 1547010345000
         },
-        "score": 4.2287607,
+        "score": 4.2318897,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472000615"
@@ -14635,7 +14635,7 @@
           "date-time": "2019-10-24T17:37:03Z",
           "timestamp": 1571938623000
         },
-        "score": 4.0402827,
+        "score": 4.0422993,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472053853"
@@ -14934,7 +14934,7 @@
           "date-time": "2019-10-24T17:36:37Z",
           "timestamp": 1571938597000
         },
-        "score": 4.2969284,
+        "score": 4.296022,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472053762"
@@ -15073,7 +15073,7 @@
           "date-time": "2019-12-02T14:14:33Z",
           "timestamp": 1575296073000
         },
-        "score": 3.9791286,
+        "score": 3.9791307,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472053932"
@@ -16671,7 +16671,7 @@
           "date-time": "2022-03-10T22:14:44Z",
           "timestamp": 1646950484000
         },
-        "score": 4.1019278,
+        "score": 4.1010776,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472027864"
@@ -16796,7 +16796,7 @@
           "date-time": "2019-11-20T17:41:59Z",
           "timestamp": 1574271719000
         },
-        "score": 5.043847,
+        "score": 5.050304,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472060194"
@@ -17046,7 +17046,7 @@
           "date-time": "2019-11-20T17:41:59Z",
           "timestamp": 1574271719000
         },
-        "score": 5.048293,
+        "score": 5.047126,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472060212"
@@ -18252,7 +18252,7 @@
           "date-time": "2019-11-28T18:40:16Z",
           "timestamp": 1574966416000
         },
-        "score": 3.9825375,
+        "score": 3.9822924,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472059497"
@@ -18375,7 +18375,7 @@
           "date-time": "2020-11-13T02:42:27Z",
           "timestamp": 1605235347000
         },
-        "score": 10.37277,
+        "score": 10.369753,
         "resource": {
           "primary": {
             "URL": "https://www.worldscientific.com/worldscibooks/10.1142/p730"
@@ -18490,7 +18490,7 @@
           "date-time": "2023-08-23T19:46:07Z",
           "timestamp": 1692819967000
         },
-        "score": 5.162212,
+        "score": 5.173447,
         "resource": {
           "primary": {
             "URL": "https://pubs.usgs.gov/publication/ofr20131236"
@@ -19416,7 +19416,7 @@
           "date-time": "2019-09-11T16:30:38Z",
           "timestamp": 1568219438000
         },
-        "score": 3.7574468,
+        "score": 3.7585707,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472025294"
@@ -19537,7 +19537,7 @@
           "date-time": "2020-07-27T02:52:13Z",
           "timestamp": 1595818333000
         },
-        "score": 3.9317553,
+        "score": 3.9313571,
         "resource": {
           "primary": {
             "URL": "https://www.worldscientific.com/worldscibooks/10.1142/p531"
@@ -19811,7 +19811,7 @@
           "date-time": "2024-05-11T03:14:15Z",
           "timestamp": 1715397255000
         },
-        "score": 2.9770308,
+        "score": 2.9718866,
         "resource": {
           "primary": {
             "URL": "https://link.springer.com/10.1007/978-94-007-6996-0_114"
@@ -20071,7 +20071,7 @@
           "date-time": "2026-07-27T10:39:41Z",
           "timestamp": 1785148781000
         },
-        "score": 3.5117483,
+        "score": 3.5117493,
         "resource": {
           "primary": {
             "URL": "https://rac.sac.org.ar/index.php/rac/article/view/3625"
@@ -20248,7 +20248,7 @@
           "date-time": "2026-07-29T04:39:20Z",
           "timestamp": 1785299960000
         },
-        "score": 3.9886875,
+        "score": 3.9897223,
         "resource": {
           "primary": {
             "URL": "https://rac.sac.org.ar/index.php/rac/article/view/1609"
@@ -20454,7 +20454,7 @@
           "date-time": "2026-10-07T15:12:22Z",
           "timestamp": 1791385942000
         },
-        "score": 2.7863655,
+        "score": 2.786367,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/522"
@@ -20609,7 +20609,7 @@
           "date-time": "2026-10-07T15:10:25Z",
           "timestamp": 1791385825000
         },
-        "score": 2.7364287,
+        "score": 2.7402806,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/521"
@@ -20764,7 +20764,7 @@
           "date-time": "2026-10-07T15:35:17Z",
           "timestamp": 1791387317000
         },
-        "score": 3.42305,
+        "score": 3.4256406,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/494"
@@ -20967,7 +20967,7 @@
           "date-time": "2026-10-07T15:12:03Z",
           "timestamp": 1791385923000
         },
-        "score": 3.1861157,
+        "score": 3.190833,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/495"
@@ -21122,7 +21122,7 @@
           "date-time": "2026-10-07T15:38:02Z",
           "timestamp": 1791387482000
         },
-        "score": 2.9145818,
+        "score": 2.9138775,
         "resource": {
           "primary": {
             "URL": "https://89.188.199.120/aitee/article/view/496"
@@ -21309,7 +21309,7 @@
           "date-time": "2026-10-07T15:24:25Z",
           "timestamp": 1791386665000
         },
-        "score": 3.3361197,
+        "score": 3.336122,
         "resource": {
           "primary": {
             "URL": "https://czasopisma.prz.edu.pl/aitee/article/view/497"
@@ -21464,7 +21464,7 @@
           "date-time": "2026-10-07T15:38:23Z",
           "timestamp": 1791387503000
         },
-        "score": 3.2290912,
+        "score": 3.2298565,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/498"
@@ -21635,7 +21635,7 @@
           "date-time": "2026-10-07T15:46:21Z",
           "timestamp": 1791387981000
         },
-        "score": 2.853568,
+        "score": 2.8522062,
         "resource": {
           "primary": {
             "URL": "https://89.188.199.120/aitee/article/view/499"
@@ -21790,7 +21790,7 @@
           "date-time": "2026-10-07T15:34:56Z",
           "timestamp": 1791387296000
         },
-        "score": 2.5317173,
+        "score": 2.531271,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/471"
@@ -21945,7 +21945,7 @@
           "date-time": "2026-10-07T15:55:30Z",
           "timestamp": 1791388530000
         },
-        "score": 3.294025,
+        "score": 3.2942948,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/482"
@@ -22100,7 +22100,7 @@
           "date-time": "2026-10-07T15:23:02Z",
           "timestamp": 1791386582000
         },
-        "score": 2.9057813,
+        "score": 2.9046278,
         "resource": {
           "primary": {
             "URL": "http://89.188.199.120/aitee/article/view/483"
@@ -22287,7 +22287,7 @@
           "date-time": "2026-10-07T15:23:22Z",
           "timestamp": 1791386602000
         },
-        "score": 3.4339094,
+        "score": 3.4338093,
         "resource": {
           "primary": {
             "URL": "https://czasopisma.prz.edu.pl/aitee/article/view/484"
@@ -22442,7 +22442,7 @@
           "date-time": "2026-10-07T15:08:43Z",
           "timestamp": 1791385723000
         },
-        "score": 3.0450168,
+        "score": 3.0426717,
         "resource": {
           "primary": {
             "URL": "https://89.188.199.120/aitee/article/view/485"
@@ -22597,7 +22597,7 @@
           "date-time": "2026-10-07T15:23:45Z",
           "timestamp": 1791386625000
         },
-        "score": 3.4717183,
+        "score": 3.4710422,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/486"
@@ -22752,7 +22752,7 @@
           "date-time": "2026-10-07T15:55:51Z",
           "timestamp": 1791388551000
         },
-        "score": 3.0418463,
+        "score": 3.0409007,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/487"
@@ -22955,7 +22955,7 @@
           "date-time": "2026-10-07T15:24:05Z",
           "timestamp": 1791386645000
         },
-        "score": 8.685587,
+        "score": 8.690525,
         "resource": {
           "primary": {
             "URL": "https://89.188.199.120/aitee/article/view/488"
@@ -23110,7 +23110,7 @@
           "date-time": "2026-10-07T15:32:26Z",
           "timestamp": 1791387146000
         },
-        "score": 3.1426673,
+        "score": 3.1426682,
         "resource": {
           "primary": {
             "URL": "https://89.188.199.120/aitee/article/view/491"
@@ -23345,7 +23345,7 @@
           "date-time": "2026-10-07T15:37:42Z",
           "timestamp": 1791387462000
         },
-        "score": 2.5324545,
+        "score": 2.5266547,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/492"
@@ -23500,7 +23500,7 @@
           "date-time": "2026-10-07T15:11:13Z",
           "timestamp": 1791385873000
         },
-        "score": 3.2977414,
+        "score": 3.3006291,
         "resource": {
           "primary": {
             "URL": "https://czasopisma.prz.edu.pl/aitee/article/view/472"
@@ -23826,7 +23826,7 @@
           "date-time": "2026-10-07T15:11:31Z",
           "timestamp": 1791385891000
         },
-        "score": 3.1196318,
+        "score": 3.1192713,
         "resource": {
           "primary": {
             "URL": "https://89.188.199.120/aitee/article/view/474"
@@ -23997,7 +23997,7 @@
           "date-time": "2026-10-07T15:31:46Z",
           "timestamp": 1791387106000
         },
-        "score": 7.5193825,
+        "score": 7.5161023,
         "resource": {
           "primary": {
             "URL": "https://czasopisma.prz.edu.pl/aitee/article/view/476"
@@ -24152,7 +24152,7 @@
           "date-time": "2026-10-07T15:13:11Z",
           "timestamp": 1791385991000
         },
-        "score": 3.2216167,
+        "score": 3.226016,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/477"
@@ -24323,7 +24323,7 @@
           "date-time": "2026-10-07T15:13:31Z",
           "timestamp": 1791386011000
         },
-        "score": 3.0367618,
+        "score": 3.0367627,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/478"
@@ -24494,7 +24494,7 @@
           "date-time": "2026-10-07T15:19:25Z",
           "timestamp": 1791386365000
         },
-        "score": 3.0358977,
+        "score": 3.0351796,
         "resource": {
           "primary": {
             "URL": "https://journals.prz.edu.pl/aitee/article/view/481"
@@ -24870,7 +24870,7 @@
           "date-time": "2024-05-27T17:23:01Z",
           "timestamp": 1716830581000
         },
-        "score": 5.7099895,
+        "score": 5.7099905,
         "resource": {
           "primary": {
             "URL": "https://www.tandfonline.com/doi/full/10.1080/03610926.2013.777739"
@@ -25102,7 +25102,7 @@
           "date-time": "2025-02-05T23:43:08Z",
           "timestamp": 1738798988000
         },
-        "score": 3.3045216,
+        "score": 3.304965,
         "resource": {
           "primary": {
             "URL": "https://103.53.35.75/ijame/article/view/7938"
@@ -25287,7 +25287,7 @@
           "date-time": "2025-02-06T04:42:53Z",
           "timestamp": 1738816973000
         },
-        "score": 2.8518682,
+        "score": 2.846489,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7791"
@@ -25435,7 +25435,7 @@
           "date-time": "2025-02-06T04:42:58Z",
           "timestamp": 1738816978000
         },
-        "score": 3.3031917,
+        "score": 3.3020191,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7926"
@@ -25620,7 +25620,7 @@
           "date-time": "2025-02-06T04:45:55Z",
           "timestamp": 1738817155000
         },
-        "score": 7.5232124,
+        "score": 7.5114303,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7979"
@@ -25790,7 +25790,7 @@
           "date-time": "2025-02-07T04:43:10Z",
           "timestamp": 1738903390000
         },
-        "score": 3.1148496,
+        "score": 3.1148534,
         "resource": {
           "primary": {
             "URL": "http://journal.ump.edu.my/ijame/article/view/8006"
@@ -25960,7 +25960,7 @@
           "date-time": "2025-02-06T04:46:59Z",
           "timestamp": 1738817219000
         },
-        "score": 7.5036077,
+        "score": 7.506244,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8172"
@@ -26130,7 +26130,7 @@
           "date-time": "2025-02-06T04:44:08Z",
           "timestamp": 1738817048000
         },
-        "score": 3.230929,
+        "score": 3.2255554,
         "resource": {
           "primary": {
             "URL": "http://journal.ump.edu.my/ijame/article/view/8069"
@@ -26278,7 +26278,7 @@
           "date-time": "2025-02-07T04:43:27Z",
           "timestamp": 1738903407000
         },
-        "score": 3.5147834,
+        "score": 3.5144033,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8165"
@@ -26437,7 +26437,7 @@
           "date-time": "2025-02-07T04:43:35Z",
           "timestamp": 1738903415000
         },
-        "score": 8.0674515,
+        "score": 8.062853,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8180"
@@ -26596,7 +26596,7 @@
           "date-time": "2025-02-06T04:46:23Z",
           "timestamp": 1738817183000
         },
-        "score": 3.1812835,
+        "score": 3.184421,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8192"
@@ -26755,7 +26755,7 @@
           "date-time": "2025-02-06T04:46:33Z",
           "timestamp": 1738817193000
         },
-        "score": 3.4723067,
+        "score": 3.4706552,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8261"
@@ -26940,7 +26940,7 @@
           "date-time": "2025-02-06T04:43:19Z",
           "timestamp": 1738816999000
         },
-        "score": 2.9124017,
+        "score": 2.9118667,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7947"
@@ -27121,7 +27121,7 @@
           "date-time": "2025-02-06T04:44:29Z",
           "timestamp": 1738817069000
         },
-        "score": 2.9748712,
+        "score": 2.9748592,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8099"
@@ -27270,7 +27270,7 @@
           "date-time": "2025-02-06T04:46:26Z",
           "timestamp": 1738817186000
         },
-        "score": 3.2557173,
+        "score": 3.2557197,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7988"
@@ -27462,7 +27462,7 @@
           "date-time": "2025-02-06T04:47:00Z",
           "timestamp": 1738817220000
         },
-        "score": 2.9770322,
+        "score": 2.9770327,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8004"
@@ -27610,7 +27610,7 @@
           "date-time": "2025-02-06T04:43:48Z",
           "timestamp": 1738817028000
         },
-        "score": 3.1478786,
+        "score": 3.147881,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8056"
@@ -27769,7 +27769,7 @@
           "date-time": "2025-02-06T04:44:18Z",
           "timestamp": 1738817058000
         },
-        "score": 9.408437,
+        "score": 9.408531,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8077"
@@ -27950,7 +27950,7 @@
           "date-time": "2025-02-06T04:44:17Z",
           "timestamp": 1738817057000
         },
-        "score": 2.7912207,
+        "score": 2.795115,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8084"
@@ -28120,7 +28120,7 @@
           "date-time": "2025-02-06T04:44:21Z",
           "timestamp": 1738817061000
         },
-        "score": 3.1867852,
+        "score": 3.1859188,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8092"
@@ -28599,7 +28599,7 @@
           "date-time": "2025-02-06T04:44:33Z",
           "timestamp": 1738817073000
         },
-        "score": 3.5098832,
+        "score": 3.5098848,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8185"
@@ -28780,7 +28780,7 @@
           "date-time": "2025-02-06T04:44:51Z",
           "timestamp": 1738817091000
         },
-        "score": 2.9131055,
+        "score": 2.907837,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8290"
@@ -28961,7 +28961,7 @@
           "date-time": "2025-02-06T04:44:51Z",
           "timestamp": 1738817091000
         },
-        "score": 7.197786,
+        "score": 7.19779,
         "resource": {
           "primary": {
             "URL": "https://103.53.35.75/ijame/article/view/8291"
@@ -29109,7 +29109,7 @@
           "date-time": "2025-02-06T04:44:47Z",
           "timestamp": 1738817087000
         },
-        "score": 3.349297,
+        "score": 3.3491807,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8289"
@@ -29450,7 +29450,7 @@
           "date-time": "2025-02-06T04:47:02Z",
           "timestamp": 1738817222000
         },
-        "score": 2.8448176,
+        "score": 2.8434749,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8048"
@@ -29609,7 +29609,7 @@
           "date-time": "2025-02-06T04:43:53Z",
           "timestamp": 1738817033000
         },
-        "score": 3.230929,
+        "score": 3.2255554,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8061"
@@ -29779,7 +29779,7 @@
           "date-time": "2025-02-06T04:43:55Z",
           "timestamp": 1738817035000
         },
-        "score": 3.0417876,
+        "score": 3.0434823,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8066"
@@ -29971,7 +29971,7 @@
           "date-time": "2025-02-06T04:44:12Z",
           "timestamp": 1738817052000
         },
-        "score": 3.1113157,
+        "score": 3.1113176,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8070"
@@ -30144,7 +30144,7 @@
           "date-time": "2025-02-06T04:43:14Z",
           "timestamp": 1738816994000
         },
-        "score": 3.1136837,
+        "score": 3.1088424,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7944"
@@ -30317,7 +30317,7 @@
           "date-time": "2025-02-06T04:43:16Z",
           "timestamp": 1738816996000
         },
-        "score": 3.1494207,
+        "score": 3.1494212,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7954"
@@ -30478,7 +30478,7 @@
           "date-time": "2025-02-06T04:43:28Z",
           "timestamp": 1738817008000
         },
-        "score": 3.150858,
+        "score": 3.1488566,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7964"
@@ -30663,7 +30663,7 @@
           "date-time": "2025-02-06T04:43:45Z",
           "timestamp": 1738817025000
         },
-        "score": 3.3059788,
+        "score": 3.30409,
         "resource": {
           "primary": {
             "URL": "http://journal.ump.edu.my/ijame/article/view/7971"
@@ -30812,7 +30812,7 @@
           "date-time": "2025-02-06T04:45:55Z",
           "timestamp": 1738817155000
         },
-        "score": 3.2298346,
+        "score": 3.229837,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7983"
@@ -30985,7 +30985,7 @@
           "date-time": "2025-02-07T04:43:02Z",
           "timestamp": 1738903382000
         },
-        "score": 3.307633,
+        "score": 3.3076334,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8000"
@@ -31133,7 +31133,7 @@
           "date-time": "2025-02-07T04:43:11Z",
           "timestamp": 1738903391000
         },
-        "score": 3.0415072,
+        "score": 3.0414805,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8139"
@@ -31281,7 +31281,7 @@
           "date-time": "2025-02-07T04:43:31Z",
           "timestamp": 1738903411000
         },
-        "score": 3.1498303,
+        "score": 3.1450763,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8174"
@@ -31429,7 +31429,7 @@
           "date-time": "2025-02-06T04:47:16Z",
           "timestamp": 1738817236000
         },
-        "score": 3.26973,
+        "score": 3.26435,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8177"
@@ -31577,7 +31577,7 @@
           "date-time": "2025-02-07T04:43:38Z",
           "timestamp": 1738903418000
         },
-        "score": 9.840082,
+        "score": 9.833641,
         "resource": {
           "primary": {
             "URL": "https://103.53.35.75/ijame/article/view/8193"
@@ -31750,7 +31750,7 @@
           "date-time": "2025-02-06T04:46:27Z",
           "timestamp": 1738817187000
         },
-        "score": 7.2033505,
+        "score": 7.205156,
         "resource": {
           "primary": {
             "URL": "https://103.53.35.75/ijame/article/view/7987"
@@ -32624,7 +32624,7 @@
           "date-time": "2026-08-12T16:02:30Z",
           "timestamp": 1786550550000
         },
-        "score": 5.8756027,
+        "score": 5.8778124,
         "resource": {
           "primary": {
             "URL": "https://www.ssrn.com/abstract=2464150"
@@ -32765,7 +32765,7 @@
           "date-time": "2026-07-27T13:42:50Z",
           "timestamp": 1785159770000
         },
-        "score": 4.3599195,
+        "score": 4.3594813,
         "resource": {
           "primary": {
             "URL": "https://link.springer.com/10.1007/978-3-642-36197-5"
@@ -34411,7 +34411,7 @@
           "date-time": "2025-08-01T18:15:42Z",
           "timestamp": 1754072142000
         },
-        "score": 3.6164362,
+        "score": 3.6164365,
         "resource": {
           "primary": {
             "URL": "https://ieeexplore.ieee.org/document/6866156/"
@@ -34526,7 +34526,7 @@
           "date-time": "2025-04-02T12:08:41Z",
           "timestamp": 1743595721000
         },
-        "score": 4.8753715,
+        "score": 4.875417,
         "resource": {
           "primary": {
             "URL": "https://www.e-enlightenment.com/item/halledOU0010160b1d/"
@@ -34661,7 +34661,7 @@
           "date-time": "2025-02-07T04:43:44Z",
           "timestamp": 1738903424000
         },
-        "score": 7.2335396,
+        "score": 7.2309275,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8280"
@@ -34809,7 +34809,7 @@
           "date-time": "2025-02-06T04:46:53Z",
           "timestamp": 1738817213000
         },
-        "score": 2.9106584,
+        "score": 2.9106607,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8314"
@@ -34957,7 +34957,7 @@
           "date-time": "2025-02-06T04:46:26Z",
           "timestamp": 1738817186000
         },
-        "score": 3.0414252,
+        "score": 3.0414267,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8315"
@@ -35105,7 +35105,7 @@
           "date-time": "2025-02-06T04:46:56Z",
           "timestamp": 1738817216000
         },
-        "score": 3.115974,
+        "score": 3.1143165,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8317"
@@ -35253,7 +35253,7 @@
           "date-time": "2025-02-06T04:44:40Z",
           "timestamp": 1738817080000
         },
-        "score": 3.040639,
+        "score": 3.0425892,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8248"
@@ -35401,7 +35401,7 @@
           "date-time": "2025-02-06T04:44:36Z",
           "timestamp": 1738817076000
         },
-        "score": 2.9164176,
+        "score": 2.9171567,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/8251"
@@ -37297,7 +37297,7 @@
           "date-time": "2026-11-02T14:06:26Z",
           "timestamp": 1793628386000
         },
-        "score": 6.775901,
+        "score": 6.78075,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095489093866"
@@ -37439,7 +37439,7 @@
           "date-time": "2026-08-12T14:43:23Z",
           "timestamp": 1786545803000
         },
-        "score": 3.978491,
+        "score": 3.9784935,
         "resource": {
           "primary": {
             "URL": "https://www.ssrn.com/abstract=2499760"
@@ -37554,7 +37554,7 @@
           "date-time": "2026-06-19T08:56:18Z",
           "timestamp": 1781859378000
         },
-        "score": 3.4917178,
+        "score": 3.4917183,
         "resource": {
           "primary": {
             "URL": "https://revuesim.org/index.php/sim/article/view/1578"
@@ -37698,7 +37698,7 @@
           "date-time": "2026-06-19T08:56:20Z",
           "timestamp": 1781859380000
         },
-        "score": 2.5373058,
+        "score": 2.5369868,
         "resource": {
           "primary": {
             "URL": "https://revuesim.org/index.php/sim/article/view/1575"
@@ -37842,7 +37842,7 @@
           "date-time": "2026-06-19T08:56:08Z",
           "timestamp": 1781859368000
         },
-        "score": 4.96714,
+        "score": 4.9662867,
         "resource": {
           "primary": {
             "URL": "https://revuesim.org/index.php/sim/article/view/1596"
@@ -38451,7 +38451,7 @@
           "date-time": "2025-10-23T17:03:00Z",
           "timestamp": 1761238980000
         },
-        "score": 4.6189375,
+        "score": 4.6189404,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1359836814004399"
@@ -39140,7 +39140,7 @@
           "date-time": "2025-10-12T11:59:26Z",
           "timestamp": 1760270366000
         },
-        "score": 4.670484,
+        "score": 4.6721244,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S089982561400150X"
@@ -39773,7 +39773,7 @@
           "date-time": "2025-06-27T21:16:03Z",
           "timestamp": 1751058963000
         },
-        "score": 4.3069396,
+        "score": 4.3074336,
         "resource": {
           "primary": {
             "URL": "https://arabjchem.org/fluorescence-detection-and-identification-of-eight-sulphonamides-using-capillary-electrophoresis-on-released-excipients-in-lake-water/"
@@ -39951,7 +39951,7 @@
           "date-time": "2019-11-20T17:42:01Z",
           "timestamp": 1574271721000
         },
-        "score": 4.9671793,
+        "score": 4.9632206,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780124095472114465"
@@ -40271,7 +40271,7 @@
           "date-time": "2018-12-20T20:30:08Z",
           "timestamp": 1545337808000
         },
-        "score": 4.4461823,
+        "score": 4.445772,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383001872"
@@ -42724,7 +42724,7 @@
           "date-time": "2024-06-05T07:45:13Z",
           "timestamp": 1717573513000
         },
-        "score": 3.9740427,
+        "score": 3.9740455,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383000210"
@@ -43780,7 +43780,7 @@
           "date-time": "2022-04-23T09:40:41Z",
           "timestamp": 1650706841000
         },
-        "score": 4.160878,
+        "score": 4.1611176,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383000040"
@@ -44575,7 +44575,7 @@
           "date-time": "2018-12-20T20:29:57Z",
           "timestamp": 1545337797000
         },
-        "score": 3.6666117,
+        "score": 3.6662233,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383000556"
@@ -44837,7 +44837,7 @@
           "date-time": "2020-08-27T05:18:27Z",
           "timestamp": 1598505507000
         },
-        "score": 3.9242892,
+        "score": 3.9222176,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383000726"
@@ -45550,7 +45550,7 @@
           "date-time": "2022-04-23T09:44:16Z",
           "timestamp": 1650707056000
         },
-        "score": 4.037548,
+        "score": 4.0391083,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383000568"
@@ -45776,7 +45776,7 @@
           "date-time": "2018-12-20T20:29:58Z",
           "timestamp": 1545337798000
         },
-        "score": 4.365196,
+        "score": 4.3651986,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B978012801238300057X"
@@ -46142,7 +46142,7 @@
           "date-time": "2018-12-20T20:30:08Z",
           "timestamp": 1545337808000
         },
-        "score": 4.1623163,
+        "score": 4.162319,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383000581"
@@ -47736,7 +47736,7 @@
           "date-time": "2022-04-23T09:44:51Z",
           "timestamp": 1650707091000
         },
-        "score": 4.227165,
+        "score": 4.23108,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383001999"
@@ -49798,7 +49798,7 @@
           "date-time": "2018-12-20T20:30:35Z",
           "timestamp": 1545337835000
         },
-        "score": 4.4345207,
+        "score": 4.4345236,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383002245"
@@ -52410,7 +52410,7 @@
           "date-time": "2018-12-20T20:29:57Z",
           "timestamp": 1545337797000
         },
-        "score": 4.303697,
+        "score": 4.303818,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383000398"
@@ -52769,7 +52769,7 @@
           "date-time": "2018-12-20T20:29:50Z",
           "timestamp": 1545337790000
         },
-        "score": 3.5635285,
+        "score": 3.5616019,
         "resource": {
           "primary": {
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128012383000404"
@@ -52970,7 +52970,7 @@
           "date-time": "2024-03-11T18:12:14Z",
           "timestamp": 1710180734000
         },
-        "score": 4.642943,
+        "score": 4.6434298,
         "resource": {
           "primary": {
             "URL": "https://ieeexplore.ieee.org/document/6979205/"
@@ -53179,7 +53179,7 @@
           "date-time": "2023-01-03T11:08:26Z",
           "timestamp": 1672744106000
         },
-        "score": 3.147253,
+        "score": 3.147202,
         "resource": {
           "primary": {
             "URL": "https://www.zealpress.com/jms/index.php/jmmet/article/view/262"
@@ -53478,7 +53478,7 @@
           "date-time": "2023-01-03T11:08:19Z",
           "timestamp": 1672744099000
         },
-        "score": 3.147842,
+        "score": 3.1492915,
         "resource": {
           "primary": {
             "URL": "https://www.zealpress.com/jms/index.php/jmmet/article/view/263"
@@ -53725,7 +53725,7 @@
           "date-time": "2023-01-03T11:08:01Z",
           "timestamp": 1672744081000
         },
-        "score": 3.0403218,
+        "score": 3.0405502,
         "resource": {
           "primary": {
             "URL": "https://www.zealpress.com/jms/index.php/jmmet/article/view/264"
@@ -54049,7 +54049,7 @@
           "date-time": "2023-01-03T11:07:57Z",
           "timestamp": 1672744077000
         },
-        "score": 3.3045216,
+        "score": 3.304965,
         "resource": {
           "primary": {
             "URL": "https://www.zealpress.com/jms/index.php/jmmet/article/view/265"
@@ -55153,7 +55153,7 @@
           "date-time": "2025-06-27T21:19:00Z",
           "timestamp": 1751059140000
         },
-        "score": 4.133083,
+        "score": 4.1328344,
         "resource": {
           "primary": {
             "URL": "https://arabjchem.org/electrochemical-preparation-of-a-novel-type-of-c-dots-zro2-nanocomposite-onto-glassy-carbon-electrode-for-detection-of-organophosphorus-pesticide/"
@@ -55372,7 +55372,7 @@
           "date-time": "2025-07-29T07:29:36Z",
           "timestamp": 1753774176000
         },
-        "score": 4.312248,
+        "score": 4.3127184,
         "resource": {
           "primary": {
             "URL": "https://www.eurjrheumatol.org/index.php/pub/article/view/56"
@@ -55527,7 +55527,7 @@
           "date-time": "2026-03-05T15:43:37Z",
           "timestamp": 1772725417000
         },
-        "score": 4.7023396,
+        "score": 4.7021294,
         "resource": {
           "primary": {
             "URL": "https://www.tandfonline.com/doi/full/10.1080/00986445.2014.880423"
@@ -55830,7 +55830,7 @@
           "date-time": "2025-02-13T20:58:32Z",
           "timestamp": 1739480312000
         },
-        "score": 6.842706,
+        "score": 6.84271,
         "resource": {
           "primary": {
             "URL": "https://link.springer.com/10.1080/14029251.2015.1033239"
@@ -56095,7 +56095,7 @@
           "date-time": "2024-03-11T18:01:49Z",
           "timestamp": 1710180109000
         },
-        "score": 4.6735926,
+        "score": 4.673596,
         "resource": {
           "primary": {
             "URL": "https://ieeexplore.ieee.org/document/7073636/"
@@ -56424,7 +56424,7 @@
           "date-time": "2025-05-08T13:41:05Z",
           "timestamp": 1746711665000
         },
-        "score": 4.159592,
+        "score": 4.1636386,
         "resource": {
           "primary": {
             "URL": "https://ieeexplore.ieee.org/document/7079461/"
@@ -56557,7 +56557,7 @@
           "date-time": "2021-04-19T14:25:09Z",
           "timestamp": 1618842309000
         },
-        "score": 4.8986163,
+        "score": 4.8998456,
         "resource": {
           "primary": {
             "URL": "https://e-journals.ku.lt/doi/10.15181/tbb.v69i1.1052"
@@ -57324,7 +57324,7 @@
           "date-time": "2026-07-27T13:42:50Z",
           "timestamp": 1785159770000
         },
-        "score": 3.6591105,
+        "score": 3.658384,
         "resource": {
           "primary": {
             "URL": "https://link.springer.com/10.1007/978-3-642-36197-5_216-1"
@@ -60735,7 +60735,7 @@
           "date-time": "2021-10-21T01:25:01Z",
           "timestamp": 1634779501000
         },
-        "score": 4.3654966,
+        "score": 4.362657,
         "resource": {
           "primary": {
             "URL": "https://www.science.org/do/10.1126/science.aac4612/abs/"
@@ -60882,7 +60882,7 @@
           "date-time": "2025-02-06T04:43:13Z",
           "timestamp": 1738816993000
         },
-        "score": 3.3804264,
+        "score": 3.3809977,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7945"
@@ -61067,7 +61067,7 @@
           "date-time": "2025-02-06T04:43:42Z",
           "timestamp": 1738817022000
         },
-        "score": 3.1887283,
+        "score": 3.1882048,
         "resource": {
           "primary": {
             "URL": "https://journal.ump.edu.my/ijame/article/view/7969"
