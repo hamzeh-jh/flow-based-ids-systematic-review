@@ -131,3 +131,88 @@ Review: Feature Engineering and Dataset Reliability in Flow-Based Network Intrus
 - The retrieved 15-page primary PDF is labelled as a paper in the NDSS Symposium 2024 proceedings and carries an NDSS DOI placeholder in its front matter, while the evidence register also contains an Expert Systems with Applications 2024 record (DOI 10.1016/j.eswa.2023.122564). The authors, framework and title overlap, so these must be treated as related outputs from one research line unless the journal version is shown to contain a materially distinct experiment.
 - The PDF reports CSE-CIC-IDS2018 best shallow-encoder F1=97.05%, detection rate=95.96%, FAR=0.10%, 186,370 parameters and inference throughput 8,534 flows/s (Table III). A deep BERT configuration reports F1=95.80%, FAR=0.47%, 29,921,153 parameters and 277 flows/s. These values are from the retrieved NDSS proceedings manuscript and must not be attributed to the ESWA journal record until a table-by-table version comparison confirms they are identical.
 - The model predicts the final flow in a sequence, using prior flows as context. This sequence-level task differs from independent per-flow classification. The dataset section includes NSL-KDD, UNSW-NB15 and CSE-CIC-IDS2018; NSL-KDD should be marked as a legacy connection-record benchmark rather than assumed to be native NetFlow.
+
+## 9. Exact journal-table extraction and reference-code audit (2027-01-02)
+
+### 9.1. Manocchio et al. (2024) — FlowTransformer, *Expert Systems with Applications* 241, 122564
+
+The version-of-record full text was inspected as a 15-page journal article (received 3 July 2023; accepted 10 November 2023; available online 23 November 2023). This is the primary journal source for the study, distinct from the earlier NDSS 2024 conference paper/preprint. Do not merge their numbers without version reconciliation.
+
+**Evaluation design and unit**
+- The model classifies the final flow in a sequence using preceding flows as context; the authors explicitly contrast this with isolated single-flow classification.
+- Three main benchmark datasets are CSE-CIC-IDS2018, NSL-KDD and UNSW-NB15. The authors use the flow-format versions of the datasets. NSL-KDD remains a legacy connection-record dataset, even though the framework accepts flow-format inputs.
+- Additional Table 4 evaluations: MQTT, CSE_CIC_IDS_v2 and TON_IOT.
+- The authors report preprocessing fitted on training data and then applied to evaluation data; the 90:10 holdout is reported in the earlier extraction. No temporal, host-disjoint or source-to-target external-network validation is established in the inspected protocol.
+- Inference throughput is measured on an NVIDIA RTX 2070 Max-Q system; the paper also specifies an Intel Core i7-10750H CPU for timing context. Do not compare throughput directly with CPU-only or different batch/sequence settings.
+
+**Table 2 — CSE-CIC-IDS2018 basic transformer (2 layers, 2 heads, FF dimension 128)**
+
+| Classification head | Input encoding | Parameters | Train flows/s | Inference flows/s | F1 | Detection rate | False-alarm rate |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Last token | Categorical embedding dense | 470,785 | 1,518 | 7,014 | 0.9651 | 95.75% | 0.22% |
+| Last token | Categorical embedding lookup | 470,641 | 354 | 7,420 | 0.9674 | 95.53% | 0.26% |
+| Last token | Categorical projection | 470,641 | 1,238 | 8,394 | 0.9682 | 95.84% | 0.21% |
+| Last token | Record embedding dense | 384,897 | 1,653 | 7,877 | 0.9676 | 95.94% | 0.19% |
+| Last token | Record projection | 193,409 | 1,341 | 8,258 | 0.9695 | 95.92% | 0.14% |
+| Last token | No input encoding | 785,049 | 1,501 | 8,258 | 0.9690 | 95.96% | 0.15% |
+
+Additional Table 2 rows show that Global Average Pooling and CLS heads perform poorly (F1 mostly around 0.32–0.36, with much higher false-alarm rates); the authors attribute this to aggregating context that may not be relevant to classification of the final flow. This is a meaningful architectural result, but it is internal benchmark evidence rather than external validation.
+
+**Table 3 — best configurations on the three principal datasets (selected rows)**
+
+| Dataset | Architecture/configuration | Parameters | Train flows/s | Inference flows/s | F1 | Detection rate | False-alarm rate |
+|---|---|---:|---:|---:|---:|---:|---:|
+| CSE-CIC-IDS2018 | Shallow encoder, 2 layers/2 heads/FF128, featurewise embedding + record dense | 186,370 | 1,606 | 8,534 | 97.05% | 95.96% | 0.10% |
+| CSE-CIC-IDS2018 | Deep BERT, 12 layers/12 heads/FF768, flatten + record projection | 29,921,153 | 89 | 277 | 95.80% | 95.48% | 0.47% |
+| NSL-KDD | Shallow encoder, 2 layers/2 heads/FF512, last token + no encoding | 920,865 | 1,469 | 6,400 | 97.95% | 98.48% | 0.55% |
+| UNSW-NB15 | Shallow encoder, 2 layers/2 heads/FF128, last token + record dense | 382,081 | 1,630 | 7,877 | 90.45% | 99.89% | 1.03% |
+
+The best shallow CSE model has about 186K parameters and 8,534 inference flows/s, whereas the listed deep BERT configuration has about 29.9M parameters and 277 flows/s. These are configuration-specific throughput results, not a general hardware-independent speed guarantee.
+
+**Table 4 — best FlowTransformer F1 across six datasets**
+- MQTT: 99.90% (2 layers, 2 heads, FF256, Last token, no input encoding).
+- CSE_CIC_IDS_v2: 99.62% (2, 2, FF128, Last token, no input encoding).
+- TON_IOT: 98.91% (2, 2, FF512, Last token, no input encoding).
+- NSL-KDD: 98.00% (12, 12, FF768, Last token, record projection).
+- CSE_CIC_IDS: 97.05% (2, 2, FF128, Last token, record embedding).
+- UNSW_NB15: 90.45% (2, 2, FF128, Last token, record embedding).
+These are best-selected configurations across datasets and should not be interpreted as one common model under a single fixed protocol. The 99%+ values on MQTT and revised CSE/ToN-IoT are dataset-specific results.
+
+**Table 5 comparison caveat**
+- The paper compares FlowTransformer with external models on NSL-KDD and CSE-CIC-IDS. The authors explicitly note different hardware: RTIDS used an RTX 2080, FlowTransformer an RTX 2070 Max-Q, and CNN-Transformer a GTX 1050. The reported training-time comparison is therefore hardware-confounded and should not be used as a clean algorithmic speed ranking.
+- In the inspected article, the authors report 25.5 seconds training time for FlowTransformer on CSE-CIC-IDS versus 195.6 seconds for RTIDS and 7,350 seconds for CNN-Transformer; this is a benchmark-specific comparison, not a controlled same-hardware experiment.
+
+**Interpretation / provisional bias**
+- D3 preprocessing leakage: Low concern based on explicit train-fitted preprocessing, subject to code confirmation.
+- D4 evaluation: Some concerns because a random holdout is used and the unit is sequential; the exact sequence construction, overlap handling across train/test and temporal ordering need verification in the reproducibility package.
+- D5 metrics: Some concerns; F1, detection rate and FAR are reported, but class-wise results and confidence intervals are not consistently available in the headline comparisons; best configurations are selected across hyperparameter grids.
+- D6 generalization: High concern for claims of operational transfer because temporal, host-disjoint and independent-network tests are not established.
+- Treat the results as sequence-context flow classification. Do not pool with independent per-row models without stratifying the experimental unit.
+
+### 9.2. Manocchio et al. (2024) — configurable flow anonymisation: exact Table 4
+
+**Exact Table 4 values.** The paper defines per-class “classification accuracy” as correctly classified samples divided by the number of samples in that class; interpret this as class-wise recall/sensitivity, not precision. The evaluation set contains 222,032 records across the listed classes.
+
+| UNSW-NB15 class | N | DT prefix-preserving | DT proposed | NN prefix-preserving | NN proposed |
+|---|---:|---:|---:|---:|---:|
+| Analysis | 105 | 17.1% | 19.9% | 22.2% | 17.2% |
+| Backdoors | 107 | 23.1% | 8.9% | 4.4% | 4.6% |
+| Benign | 217,444 | 96.4% | 99.7% | 98.8% | 99.8% |
+| DoS | 233 | 13.6% | 25.3% | 7.8% | 23.7% |
+| Exploits | 1,222 | 13.5% | 61.5% | 27.1% | 59.9% |
+| Fuzzers | 1,015 | 18.9% | 57.9% | 54.0% | 63.6% |
+| Generic | 1,504 | 84.3% | 95.9% | 91.7% | 95.8% |
+| Reconnaissance | 352 | 85.8% | 87.8% | 85.7% | 86.3% |
+| Shellcode | 45 | 18.2% | 24.8% | 21.2% | 50.3% |
+| Worms | 5 | 8.2% | 4.4% | 4.1% | 0.0% |
+| Overall accuracy | — | 92.7% | 98.9% | 97.1% | 99.0% |
+
+- The proposed approach improves overall accuracy by 6.2 percentage points for the decision tree (92.7→98.9) and 1.9 points for the neural network (97.1→99.0), based on the displayed rounded values.
+- Per-class results are highly uneven. For example, proposed DT recall is 61.5% for Exploits and 57.9% for Fuzzers, but only 8.9% for Backdoors and 4.4% for Worms. Proposed NN recall is 59.9% for Exploits, 63.6% for Fuzzers, but 0% for Worms (N=5). Thus, near-99% overall accuracy masks weak minority-class detection.
+- The evaluation set is dominated by benign records (217,444/222,032, approximately 97.9%). Overall accuracy is therefore prevalence-dominated and should not be presented as balanced multiclass performance.
+- Method: preprocessing (log-normalisation and one-hot encoding) precedes anonymisation; one-hot categories are capped using the 100 most frequent values in the training split. A 70:30 random holdout is used; SMOTE oversampling is applied to the training portion only; each model is repeated five times with different train/test samples and mean accuracy is reported.
+- Topology roles are explicitly encoded (servers, routers, users, external, firewall, localhost/loopback); 40% of users are randomly assigned to the external class to avoid making “external” a soft label for attack traffic, because all external traffic in the original dataset was attack traffic.
+- Table 4 is about ML utility after anonymisation. The abstract's “up to 50% reduced information leakage” is a separate privacy result and must not be conflated with classification accuracy.
+- The proposed code implementation is public: https://github.com/liamdm/NetworkTraceAnonymiser. The Python code uses UUID4 pseudonyms, stores host→pseudonym state in a JSON file, maps original IP prefixes to administrator-defined logical groups, and emits anonymised IPs plus optional group columns. Unmatched IPs are returned unchanged. The mapping state file preserves a host-to-pseudonym correspondence and must be protected as sensitive linkage material; it is not appropriate to describe the whole release package as fully anonymous merely because the generated pseudonyms are non-reversible in isolation.
+- Code audit nuance: the Python implementation applies modulo arithmetic to map a 128-bit UUID integer into a configured IPv4 output range. The resulting output is necessarily range-bounded and may collide; the code's persistent state preserves stable pseudonyms, but does not itself establish a formal privacy guarantee or collision-free mapping. The paper's formal privacy argument and the actual Python implementation should be distinguished.
+- Study-level interpretation: privacy–utility trade-off is useful evidence for dataset reliability and safe data sharing. However, the extremely imbalanced evaluation set, very small Backdoors/Worms samples, and weak minority-class recalls mean the overall-accuracy advantage should be qualified. The model evaluation uses one benchmark lineage and random holdout; no cross-network or temporal validation is established.
