@@ -82,3 +82,80 @@ Full-text extraction: `data/studies/ROPONENA-2025-real-netflow-workflow.md`. Thi
 
 The evidence must be bounded carefully: the baseline institutional traffic is unlabeled, injected anomalies are primarily server overload generated with Apache JMeter, and the authors explicitly note limited anomaly diversity. The raw dataset is not public. Source IP is used in grouping and unique-source-IP features; time-of-day partitions may encode institution-specific schedules. The proposed Bayesian reliability calculation assumes independence of the two models' correctness, which is not demonstrated for models operating on the same traffic. The 2024 IEEE conference paper is a related earlier output from the same research line and dataset; count the journal paper as the fuller study record and do not count the conference version as an independent dataset or replication.
 
+
+
+## Public-candidate evidence extraction — batch 1 (provisional, 2027-01-01)
+
+This batch adds publisher-verified evidence for candidates surfaced through public-web discovery. It does not replace formal database exports or establish the final PRISMA set. Exact split/preprocessing details are marked unclear where the publisher text inspected did not establish them.
+
+### 1. Bilal et al. (2026) — hybrid feature selection for flow-based IDS
+- **Data/task:** CIC-IDS-2017, CSE-CIC-IDS2018 and NF-UNSW-NB15; explicitly flow-based IDS.
+- **Feature engineering:** deterministic hybrid selector fusing Mutual Information, Random Forest and XGBoost importances, with simplex search and a single threshold; compared 10 selectors with six ensemble learners.
+- **Evaluation/reported evidence:** leakage-safe protocol is claimed by the authors; feature count reduced from 78 to 31 in the reported example. Throughput increases about 9–10%; p50 latency 0.44→0.40 ms and p99 1.40→1.20 ms. FPR reduction reported at 15–19%; macro-F1, AUROC, 95% CIs and paired tests reported. Also includes a 24-hour SOC replay.
+- **Reliability caveat:** full publisher abstract establishes cross-dataset shift diagnosis, but detailed split boundaries and feature-selector fitting scope require full methods/table audit. Do not infer leakage-free cross-domain generalization merely from the phrase “leakage-safe protocol.”
+- **DOI:** 10.1109/TDSC.2026.3664110.
+
+### 2. Choi et al. (2025) — attack-specific NetFlow feature analysis
+- **Data/task:** NF-BoT-IoT-v2 and NF-ToN-IoT-v2; explicitly NetFlow IoT datasets.
+- **Feature engineering:** six filter-based feature-selection algorithms; attack-specific feature ranking rather than one global ranking; two unsupervised IDS validators (Isolation Forest and Autoencoder).
+- **Reported evidence:** mean detection-accuracy improvement across attack types reported as 38.36% for Isolation Forest and 2.84% for Autoencoder.
+- **Reliability caveat:** accessible publisher abstract establishes datasets and methods, but does not establish whether selector fitting and hyperparameter decisions were isolated from the test data. Preserve as unclear until complete methods are checked. The two datasets are benchmark derivatives and do not constitute independent operational networks.
+- **DOI:** 10.1016/j.cose.2025.104536.
+
+### 3. Mondragon et al. (2025) — Advanced IDS flow benchmark
+- **Data/task:** benchmark of 14 network-flow datasets and seven algorithm families; each dataset is supplied with train/validation/test partitions. Macro-F1 is the main comparative metric.
+- **Evaluation reliability:** study uses Friedman and Nemenyi post-hoc ranking; the reported top-ranked CFC method is not statistically distinguishable from LCCDE and NN in the cited comparison. Some methods fail to complete datasets due to resource constraints.
+- **Dataset reliability observations:** authors note inconsistent preprocessing/label versions across prior work, substantial class imbalance (including extreme ratios in UNSW-NB15 and NDSec-1), and performance differences among datasets even when flow feature standards are similar. They caution that it is unclear whether erroneous or corrected CIC-IDS versions were used in some source studies.
+- **Caveat:** preprocessed benchmark partitions improve reproducibility but do not themselves prove absence of temporal, host, or capture-level dependence. Dataset derivatives should not be treated as independent collection sites.
+- **DOI:** 10.1007/s10489-025-06422-4.
+
+### 4. Jablaoui et al. (2025) — CNN/GRU IoT IDS
+- **Data/task:** NF-UNSW-NB15 and NF-CSE-CIC-IDS2018, binary classification; CNN, GRU and CNN-GRU compared.
+- **Metrics/results:** accuracy, precision, recall, F1, FAR, AUC and processing time; CNN-GRU reports 98.60% accuracy on NF-UNSW-NB15 and 97.95% on NF-CSE-CIC-IDS2018.
+- **Reliability caveat:** publisher text inspected confirms the flow datasets and reported headline results, but the exact partition protocol and scaler fitting boundary were not verified in the accessible extracted sections. Cross-dataset transfer is not established by testing separately on two datasets.
+- **DOI:** 10.1186/s13638-025-02477-6.
+
+### 5. Yang & Liu (2026) — XGA-E graph-based NetFlow anomaly detection
+- **Data/task:** NF-CSE-CIC-IDS2018-v2; 10% stratified random sample, then 70:30 train/test. Flow records are represented as graph edges; source/destination IP addresses become nodes.
+- **Feature/preprocessing:** source/destination ports and other redundant/missing columns are removed; categorical features are TargetEncoded on both sets; L2 normalization and StandardScaler are applied before graph construction. Edge features include TCP flags, protocol, duration, bytes and packets.
+- **Metrics/results:** Macro-F1 98.81% reported for XGA-E on NF-CSE-CIC-IDS2018-v2; XGA-E-CatBoost detection rate 95.09% under 4% label pollution, with XGA-E-XGBoost at 92.79%. PGExplainer identifies influential edges/subgraphs.
+- **Risk-of-bias signal:** applying TargetEncoder “on both sets” and fitting normalization/StandardScaler without a clearly stated train-only fit boundary raises a material preprocessing-leakage concern. Graph construction using IP nodes may also allow host identity/topology overlap across the random split. These are concerns requiring code/protocol verification, not proof that reported scores are invalid.
+- **DOI:** 10.1186/s42400-025-00487-x.
+
+### 6. Talpini et al. (2024) — uncertainty quantification and OoD detection
+- **Data/task:** NF-ToN-IoT-v2 (43 NetFlow features) and CIC-IDS2017 (CICFlowMeter, 80 features), both explicitly per-flow. Timestamp and source/destination IP are removed; constant features are removed.
+- **Evaluation:** closed-set classification and open-set/OoD scenarios; unknown classes are withheld at rates represented by 30%, 60% and 80% unknown-class scenarios. Known-class data are split 60% train, 20% validation, 20% test; standardization uses training data of known classes.
+- **Contribution:** compares uncertainty methods and develops Bayesian Neural Network approach; relevant to calibration, unknown-attack recognition and reliability beyond closed-set F1.
+- **Caveat:** three sparse CIC-IDS2017 classes are omitted; the benchmark setting is class-withholding rather than temporal or cross-network generalization. Do not conflate OoD detection with a demonstrated real-time zero-day deployment.
+- **DOI:** 10.1007/s40860-024-00238-8.
+
+### 7. Sarhan et al. (2022 online / 2023 issue) — federated CTI sharing
+- **Data/task:** NF-UNSW-NB15-v2 and NF-BoT-IoT-v2, treated as two organizations/clients; both use common NetFlow v9 features. Three scenarios: federated, centralized and localized learning.
+- **Evaluation:** each dataset split 70:30 train/test; Min-Max scaling is reported. In federated learning, each client retains its own dataset while a global server aggregates model updates.
+- **Reliability contribution:** directly models non-IID cross-organization learning and compares privacy-preserving federation with centralized/local baselines.
+- **Caveat:** a two-benchmark simulation is not equivalent to deployment across independently collected organizations. The inspected text does not establish whether Min-Max parameters are fitted only on training partitions; verify before final risk-of-bias rating.
+- **DOI:** 10.1007/s10922-022-09691-3. Online publication 7 October 2022; issue year 2023.
+
+### 8. Bakhtiar et al. (2026) — real organizational NetFlow anomaly prioritization
+- **Data/task:** 341,061 de-duplicated real organizational flows collected 18–21 May 2026; one-minute behavioral features; compact Autoencoder; separately validated on NF-CSE-CIC-IDS2018-v3.
+- **Private evaluation:** chronological split: 18–19 May training, 20 May validation/threshold calibration, 21 May unseen-day test; scaler fitted on training only. 7,082 of 123,259 unseen-day flows (5.75%) prioritized.
+- **Public benchmark:** headline architecture comparison reports 91.55% accuracy, 91.02% recall and 91.48% F1 across three seeds. However, the P92.5 threshold was initially selected after inspecting labeled test results, and 2,570 rows overlapped with a later fixed test set in the exploratory history. A post-revision row-disjoint 200,000-row confirmation was subsequently performed with predictions sealed before labels were joined; this yielded 91.46% accuracy, 61.19% precision, 85.39% recall, 71.27% F1, 7.68% FPR and ROC-AUC 0.941 across three seeds. Infiltration recall remained low (31.75–32.77%).
+- **Interpretation:** private organizational scores are anomaly-prioritization outputs without comprehensive attack ground truth, not confirmed attack-detection accuracy. The public benchmark's initial threshold-selection history must be disclosed alongside the later row-disjoint confirmation.
+- **DOI:** 10.1007/s44163-026-02868-8.
+
+### 9. FPGA-based VAE (ISOCC 2025)
+- **Data/task:** CIC-IDS2017 flow-based features; FPGA VAE cores target attack categories.
+- **Reported metrics:** recall up to 0.97 and F1 0.884; precision trade-off is reported for DoS (0.8003 versus 0.9605 for the software comparison).
+- **Caveat:** IEEE Xplore abstract and proceedings metadata verify flow-level input and conference date (15–18 October 2025); complete split, feature preprocessing and hardware measurement details remain to be extracted from the full paper. Xplore indexing date (14 January 2026) is not the conference publication date.
+- **DOI:** 10.1109/ISOCC66390.2025.11329785.
+
+### 10. BigFlow-NIDS (Data in Brief, 2026) — dataset evidence stratum
+- **Data/task:** dataset paper reporting 66,935,021 NetFlow records, 55 features and 32 attack categories.
+- **Synthesis role:** dataset scale, feature schema, class distribution, label provenance, duplicate handling and benchmark lineage are more relevant than treating it as a model-comparison paper.
+- **Caveat:** all dataset construction, labeling and duplicate/overlap details must be checked against the full data article and released files before quantitative claims are used.
+- **DOI:** 10.1016/j.dib.2026.112530.
+
+### 11. Tserenkhuu et al. (2025) — SDN-IoT IDS with XAI feature selection
+- **Status:** remains provisional. Public IEEE metadata identifies flow-based datasets and XAI feature selection, but exact dataset/feature provenance, split design, preprocessing boundaries and class-wise results have not yet been extracted from full text.
+- **DOI:** 10.1109/ACCESS.2025.3595595.
+
