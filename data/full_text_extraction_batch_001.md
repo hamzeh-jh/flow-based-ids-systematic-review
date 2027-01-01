@@ -58,8 +58,8 @@ Review: Feature Engineering and Dataset Reliability in Flow-Based Network Intrus
 - **Reference:** Computers & Security, 157, 104536. DOI: https://doi.org/10.1016/j.cose.2025.104536.
 - **Task / datasets:** Attack-specific feature ranking for NF-BoT-IoT-v2 and NF-ToN-IoT-v2; two unsupervised IDS validation models. The publisher preview indicates four attack types were analysed in NF-BoT-IoT-v2 and nine in NF-ToN-IoT-v2.
 - **Feature engineering:** Six filter-based feature-selection algorithms; the full dataset is reformatted into attack-specific subsets, each containing normal traffic and one attack type. Features are ranked separately for each subset.
-- **Abstract-level result:** Mean detection-accuracy improvement of 38.36% with Isolation Forest and 2.84% with autoencoder across attack types.
-- **Access status:** The authors' institutional laboratory publication page links a PDF hosted on Google Drive, confirming that an author-posted copy is advertised. The viewer route available in this session did not expose the PDF bytes, so detailed tables could not yet be inspected.
+- **Abstract-level result:** Mean detection-accuracy improvement of 38.36% with Isolation Forest and 2.84% with autoencoder across attack types. The institutional repository confirms the same abstract and bibliographic metadata.
+- **Access status:** The institutional repository exposes the abstract and bibliographic record but the publisher marks the full text as subscription/purchase access. A PDF link advertised by an institutional page could not be retrieved as readable article bytes in this session; detailed tables remain uninspected.
 - **Pending:** Exact selector names, per-attack rankings, split, preprocessing fit boundaries, per-class confusion matrices, metric denominator, repeat count and uncertainty.
 - **Reliability note:** Do not interpret abstract-level averages as percentage-point gains until the metric definition is checked.
 - **Judgement:** Eligible flow-based feature-analysis candidate; quantitative extraction remains pending inspection of the author PDF.
@@ -92,3 +92,9 @@ Review: Feature Engineering and Dataset Reliability in Flow-Based Network Intrus
 - Audit BigFlow source versions, merge/deduplication, label mapping and source lineage per row.
 - Inspect NFIoT-GATE-DTL code/method to establish image-block formation relative to train/validation/test split.
 - Update reference register and risk-of-bias worksheet only after exact bibliographic metadata and page/table evidence are verified.
+
+
+## Retrieval verification update (2027-01-02)
+- ResDNViT: publisher metadata and abstract reconfirmed directly from the Elsevier ScienceDirect result. Open-access/Creative Commons status, publication date (5 July 2025), complete author names, four dataset names, five N-BaIoT device categories, four-category-train/one-category-test design, and “data available on request” statement are confirmed. The publisher full-text body was not readable through the available retrieval route; no table-level numerical values were copied from secondary sources.
+- Choi et al.: author names, October 2025 publication, journal/volume/article number, DOI, peer-review metadata and abstract result were corroborated by the authors' institutional repository. Elsevier page indicates access by institution or purchase. Full-text tables remain pending.
+- A later review article surfaced secondary accuracy figures for ResDNViT (CICIDS2017_improved 99.93%, Bot-IoT 99.85%, CICIoT2022 98.42%, N-BaIoT binary/3-class 99.99%, 10-class 99.80%). These figures are **not** transcribed into the primary-study extraction or manuscript results because the original ResDNViT tables were not inspected. They may be used only as a retrieval lead, never as primary extracted evidence.
