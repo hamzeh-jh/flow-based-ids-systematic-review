@@ -2,6 +2,10 @@ name: Harvest OpenAlex and Crossref metadata
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "scripts/harvest_openalex_crossref.py"
+      - ".github/workflows/harvest-openalex-crossref.yml"
 
 permissions:
   contents: write
