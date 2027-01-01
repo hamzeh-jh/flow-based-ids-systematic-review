@@ -30,8 +30,8 @@ Review: Feature Engineering and Dataset Reliability in Flow-Based Network Intrus
 - **Judgement:** Eligible primary study for flow-based transformer architecture; stratify results by dataset lineage.
 - **Locators:** Publisher full text, Sections 6.1–6.2 (ingestion/preprocessing), 7 (method/splits/metrics), Table 2 and appendices.
 
-## 3. Manocchio et al. (2024) — configurable flow anonymisation
-- **Reference:** Computers and Electrical Engineering, 118(B), 109465. DOI: https://doi.org/10.1016/j.compeleceng.2024.109465. Open access.
+## 3. Manocchio, Layeghy, Gwynne & Portmann (2024) — configurable flow anonymisation
+- **Reference:** Liam Daly Manocchio, Siamak Layeghy, David Gwynne and Marius Portmann. Computers and Electrical Engineering, 118(B), 109465. DOI: https://doi.org/10.1016/j.compeleceng.2024.109465. Open access.
 - **Task / unit:** Privacy-preserving anonymisation of network-flow data, evaluated for ML-NIDS utility.
 - **Dataset:** UNSW-NB15 flow features and published network topology; multiclass attack classification.
 - **Method:** Configurable anonymisation groups addresses by topology roles (servers, routers, users, external, firewall, localhost/loopback), compared with prefix-preserving anonymisation. Numerical fields log-normalised; categorical fields one-hot encoded, limited to 100 most frequent levels in the training split.
@@ -56,12 +56,13 @@ Review: Feature Engineering and Dataset Reliability in Flow-Based Network Intrus
 
 ## 5. Choi, Rheey & Park (2025) — attack-specific feature analysis
 - **Reference:** Computers & Security, 157, 104536. DOI: https://doi.org/10.1016/j.cose.2025.104536.
-- **Task / datasets:** Attack-specific feature ranking for NF-BoT-IoT-v2 and NF-ToN-IoT-v2; two unsupervised IDS validation models.
-- **Feature engineering:** Six filter-based feature-selection algorithms; attack-specific subsets rather than one global ranking.
+- **Task / datasets:** Attack-specific feature ranking for NF-BoT-IoT-v2 and NF-ToN-IoT-v2; two unsupervised IDS validation models. The publisher preview indicates four attack types were analysed in NF-BoT-IoT-v2 and nine in NF-ToN-IoT-v2.
+- **Feature engineering:** Six filter-based feature-selection algorithms; the full dataset is reformatted into attack-specific subsets, each containing normal traffic and one attack type. Features are ranked separately for each subset.
 - **Abstract-level result:** Mean detection-accuracy improvement of 38.36% with Isolation Forest and 2.84% with autoencoder across attack types.
-- **Pending:** Exact selector names, per-attack rankings, split, preprocessing fit boundaries, per-class confusion matrices, metric denominator, repeat count and uncertainty. Publisher access route exposed abstract/article preview, not full article text.
+- **Access status:** The authors' institutional laboratory publication page links a PDF hosted on Google Drive, confirming that an author-posted copy is advertised. The viewer route available in this session did not expose the PDF bytes, so detailed tables could not yet be inspected.
+- **Pending:** Exact selector names, per-attack rankings, split, preprocessing fit boundaries, per-class confusion matrices, metric denominator, repeat count and uncertainty.
 - **Reliability note:** Do not interpret abstract-level averages as percentage-point gains until the metric definition is checked.
-- **Judgement:** Likely eligible; detailed quantitative extraction pending full text.
+- **Judgement:** Eligible flow-based feature-analysis candidate; quantitative extraction remains pending inspection of the author PDF.
 
 ## 6. Wasswa, Abbass & Lynar (2025) — ResDNViT
 - **Reference:** Expert Systems with Applications, 282, 127504. DOI: https://doi.org/10.1016/j.eswa.2025.127504. Open access.
@@ -72,9 +73,10 @@ Review: Feature Engineering and Dataset Reliability in Flow-Based Network Intrus
 - **Pending:** Dataset-specific flow provenance, matrix construction order, schema, splits for other datasets, sample counts, per-class metrics, repeated runs and code. Data availability says available on request.
 - **Judgement:** Likely eligible; full-text extraction and exact metrics pending.
 
-## 7. Lee et al. (2026) — graph modeling of encrypted network flows
-- **Reference:** DOI 10.1016/j.comnet.2026.112940. Exact title, authors, datasets, graph split, metrics and full-text availability still require publisher-version verification.
-- **Status:** Candidate only. Do not include in synthesis until bibliographic record and full text confirm a flow-record experimental unit and separable results.
+## 7. Lee, Jung & Lee (online 2027) — topology-aware encrypted-flow IDS
+- **Reference:** Seonwoo Lee, Hyeran Jung and Taejin Lee, “Topology-aware unsupervised intrusion detection from network flows in encrypted traffic,” Computer Networks, DOI 10.1016/j.comnet.2026.112940. An external article catalogue reports online publication on 1 January 2027; the DOI contains 2026, so final volume/year metadata must be checked against Elsevier.
+- **Scope:** Title explicitly identifies unsupervised intrusion detection from network flows in encrypted traffic. This is a strong flow-level candidate, but graph construction and evaluation details remain unknown.
+- **Status:** Advance to full-text retrieval. Do not extract model performance or risk-of-bias judgements until publisher full text is inspected.
 
 ## Cross-study synthesis from this batch
 1. FlowTransformer explicitly fits preprocessing on training data only; the anonymisation study limits one-hot category levels using training data.
@@ -85,7 +87,7 @@ Review: Feature Engineering and Dataset Reliability in Flow-Based Network Intrus
 6. Choi and ResDNViT remain abstract-level pending full text and detailed result tables.
 
 ## Next actions
-- Obtain full text or author manuscripts for Choi and ResDNViT; verify Lee's exact metadata before retrieval.
+- Inspect the author-posted Choi PDF; obtain full text or author manuscript for ResDNViT; retrieve Lee et al. from the publisher and verify online publication year versus DOI year.
 - Extract per-class Table 4 results from the anonymisation study and relevant FlowTransformer tables.
 - Audit BigFlow source versions, merge/deduplication, label mapping and source lineage per row.
 - Inspect NFIoT-GATE-DTL code/method to establish image-block formation relative to train/validation/test split.
