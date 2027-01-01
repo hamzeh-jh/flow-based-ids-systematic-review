@@ -28,12 +28,18 @@
 | eX-NIDS: explainable NIDS with LLMs (Computers and Electrical Engineering, 2026 issue; DOI 10.1016/j.compeleceng.2025.110826) | Hold / metadata and flow provenance check | Publisher search result describes flow-based NIDS and NetFlow, but complete author metadata and the exact underlying flow-level evaluation were not available in this pass. | Retrieve publisher full record/full text; verify publication date, authors, datasets and whether explanation evaluation uses actual flow records. |
 | FSG-NID: Early network intrusion detection via flow segment graph analysis (Computer Networks, 2026; DOI 10.1016/j.comnet.2026.112389) | Hold / input unit to verify | Publisher search record describes early detection and graph modeling but the indexed abstract needs full-text inspection to establish whether the experimental unit is a flow record or packet/segment. | Inspect input construction and labels; include only if flow-derived records are central to the experiment. |
 
+
+| Li et al., NFIoT-GATE-DTL IDS (Engineering Applications of Artificial Intelligence, 2025; DOI 10.1016/j.engappai.2025.110046) | Provisional include | Publisher record identifies NetFlow-based IoT IDS and a flow-to-3D-image representation; directly relevant to the flow-derived image subgroup. | Extract source dataset lineage, image construction, split unit, preprocessing/augmentation scope and leakage controls. |
+| Ajayan et al., XNFT: Explainable Network Flow Transformer for DDoS detection (Computer Networks, 2026; DOI 10.1016/j.comnet.2026.112224) | Provisional include | Publisher record identifies flow-level DDoS detection, four NetFlow benchmarks, IP-entity-disjoint evaluation and SHAP/LIME-style explanation evidence. | Verify exact benchmark names, entity-disjoint split implementation, label provenance, metrics and explanation validation in full text. |
+| Cross-Dataset Evaluation of 1D-CNN and LSTM Architectures for Robust NIDS (IEEE, 2026; DOI 10.1109/TENSYMP68909.2026.11704085) | Hold / metadata and flow provenance | Public IEEE abstract reports NF-ToN-IoT to NF-BoT-IoT cross-dataset testing, but complete author metadata and full methods need verification. | Obtain full paper and author metadata; audit train/test transfer direction, preprocessing fit, and whether both datasets are NetFlow records. |
+| E-FGAD: Privacy-Based Edge-Centric Federated Graph Learning for IoT IDS (IEEE Access, 2026; DOI 10.1109/ACCESS.2026.3710536) | Hold / flow-level eligibility | Public IEEE abstract references NF-BoT-IoT-v3 and NF-ToN-IoT-v3, but the exact flow-level experimental unit and graph construction need confirmation. | Inspect complete paper, dataset provenance, client partitioning and graph/node split leakage risks. |
+
 ## Preliminary disposition
 
-- **Unique provisional includes:** 14 candidates (excluding the already-recorded Time Matters paper).
-- **Hold pending full-text provenance/metadata:** 5 candidates (feature selection/normalization; Talukder; Bag2image; eX-NIDS; FSG-NID).
+- **Unique provisional includes:** 16 candidates (excluding the already-recorded Time Matters paper).
+- **Hold pending full-text provenance/metadata:** 7 candidates (feature selection/normalization; Talukder; Bag2image; eX-NIDS; FSG-NID; Cross-Dataset 1D-CNN/LSTM; E-FGAD).
 - **Already represented duplicate:** 1 candidate (Time Matters); do not count it again.
-- These categories account for the 20 candidate rows screened in the public-candidate register at this stage; they are not the final review inclusion count.
+- These categories account for 24 public-candidate rows at this triage stage; they are not the final review inclusion count.
 - **Not yet a final included-study count:** the above dispositions are candidate-level triage, not the PRISMA included set. Formal database exports, deduplication, full-text eligibility and extraction remain outstanding.
 
 ## Screening cautions
