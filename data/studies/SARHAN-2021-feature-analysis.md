@@ -68,8 +68,9 @@
 - TTL artifact discussion: Section 5.1, especially discussion around Figure 2.
 - Full metrics: Tables 5, 7 and 9 (verify table numbering/layout in the final PDF).
 
-## Source and related journal record
+## Source and version-integrity correction
 
 - Preprint full text: https://arxiv.org/html/2108.12732
-- Related 2024 journal article: Sarhan et al., “Feature extraction for machine learning-based intrusion detection in IoT networks,” Digital Communications and Networks 10(1), 205–216. DOI: https://doi.org/10.1016/j.dcan.2022.08.012
-- **Version-linkage note:** The 2024 journal article is a related/follow-up publication, not automatically an independent study. Compare datasets, experiments, tables and text before counting it separately.
+- **Do not conflate with** Sarhan et al., “Feature extraction for machine learning-based intrusion detection in IoT networks,” arXiv:2108.12722 / Digital Communications and Networks 10(1), 205–216 (2024), DOI: https://doi.org/10.1016/j.dcan.2022.08.012. These are distinct records with different arXiv identifiers, titles, author lists and experimental emphases.
+- The 2024 journal article page currently explicitly marks that article as **retracted**. It is therefore excluded from the review's evidential synthesis and must not be used to support performance claims. Keep a separate retraction log entry for transparency. Source: https://journal.hep.com.cn/dcn/EN/10.1016/j.dcan.2022.08.012
+- This 2021 Feature Analysis preprint is not thereby retracted; assess its own publication history independently. Do not infer its peer-review status from the 2024 paper.
