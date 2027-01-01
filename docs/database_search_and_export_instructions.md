@@ -90,3 +90,7 @@ For OpenAlex, preserve exact parameters, publication-date filters, page size, se
 - Search dates are actual execution dates; never backdate or fabricate Scopus/WoS counts or exports.
 - PRISMA must name the sources actually searched (OpenAlex, Crossref, publisher platforms, Google Scholar and citation searching) and use counts computed from raw records.
 - Store raw exports under data/raw_search/, with separate merged master records and duplicate log. Re-run searches immediately before submission.
+
+## Automated OpenAlex/Crossref metadata harvest
+
+A standard-library Python harvester is available at `scripts/harvest_openalex_crossref.py`. Follow `docs/openalex_crossref_api_harvest.md` for execution and validation. The script is committed but its API retrieval is not considered executed until its raw JSON pages and generated search log are added to the repository. Do not populate PRISMA counts before those outputs exist.
