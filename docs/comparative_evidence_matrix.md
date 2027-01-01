@@ -10,9 +10,10 @@
 | Schraven, Windmann & Niggemann (2026), ICISSP, DOI 10.5220/0014463900004061 | MAWILab v1.1-derived multi-year real backbone traffic | Time-respecting evaluation, long-horizon temporal drift, nAUT | Models degrade on future years; 2–3 year training windows offer a useful benchmark-specific trade-off | Inherited MAWILab label uncertainty; binary framing; one underlying annotation ecosystem; verify pipeline details for feature leakage |\n| Awad et al. (2022), *Sensors* 22(16), 6164 | NF-ToN-IoT-v2, 16.94M reported flows | RF feature importance, Pearson correlation, IQR, 13 binary / 17 multiclass features | Reported binary F1=1.00 and weighted multiclass F1=0.98; RF MITM F1=0.59 | IPv4 addresses retained as integer features; preprocessing/split order unclear; record-count inconsistency (16.94M vs 4.42M); no cross-dataset/temporal validation |
 
 
+| Engelen, Rimmer & Joosen (2021), IEEE SPW | CICIDS2017 PCAP-to-flow pipeline; original CICFlowMeter and corrected regenerated version | Flow construction, TCP termination, feature extraction, attack simulation, labeling validity | TCP appendices reported as 25.9% of dataset; >20% of traces reconstructed or relabeled; >25% meaningless artefact flows (some classes ~50%); corrections materially alter benchmark results | Deep audit of one controlled benchmark; supplementary documentation is same study; corrected data does not remove testbed limitations or establish production generalization |
 | Layeghy & Portmann (2023), *Computers & Electrical Engineering* 108, 108692 | Four common-format NetFlow datasets: NFv2-UNSW-NB15, NFv2-CIC-2018, NFv2-ToN-IoT, NFv2-BoT-IoT; journal abstract reports eight models | Domain-specific vs source-to-target cross-domain evaluation; SHAP interpretation of feature–label associations | No model generalizes across all dataset combinations; transfer is asymmetric; publisher abstract reports unsupervised methods perform better overall in the tested scenarios | Detailed preprint reports seven models while journal abstract reports eight; preprint-only decay figures (56.28% supervised, 28.33% unsupervised) require confirmation against final journal tables; not temporal evaluation; benchmark-label validity not independently audited |
 
-## Cross-study synthesis
+8. **Ground-truth and flow-construction defects can invalidate feature evidence upstream.** Engelen et al. identify TCP appendix artefacts, direction-dependent labeling errors, and attempted/empty attack flows in the original CICIDS2017 pipeline; distinguish their separate reported quantities and check dataset/tool versions before applying the findings to derivatives.\n\n## Cross-study synthesis
 
 1. **Feature utility is contextual.** Komisarek et al. identify a compact ten-feature subset across five NetFlow datasets, but also report inconsistent sample-size thresholds (about 500 versus 2,000) and an apparent inconsistency in the final feature list. These details should be treated as reporting uncertainty, not harmonized by assumption.  The Sarhan study indicates that feature rankings and useful subset sizes vary by dataset and selector; a universal feature ranking should not be assumed.
 2. **Dataset reliability and deployment validity are coupled.** Dataset-specific artifacts (e.g., TTL/topology dependence) can produce apparently strong results without proving robust detection behavior.
@@ -37,7 +38,7 @@
 - `data/studies/SARHAN-2022-standard-features-shap.md`
 - `data/studies/HATHANH-2026-TANIDS.md`
 - `data/studies/SCHRAVEN-2026-MAWIFLOW.md`\n- `data/studies/AWAD-2022-nf-ton-iot-v2.md`
-- `data/studies/LAYEGHY-2023-explainable-cross-domain.md`
+- `data/studies/LAYEGHY-2023-explainable-cross-domain.md`\n- `data/studies/ENGELEN-2021-CICIDS2017-dataset-audit.md`
 
 ## Remaining work
 
