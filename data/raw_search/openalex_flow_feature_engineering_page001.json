@@ -2,7 +2,7 @@
   "meta": {
     "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
     "count": 6990,
-    "db_response_time_ms": 103,
+    "db_response_time_ms": 78,
     "page": null,
     "per_page": 100,
     "next_cursor": "IlszMC45MTczOTUsIDE3MzU2ODk2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDQxNDgxNjM0OSddICAjIGxlYW4gZm9sZGVkIg==",

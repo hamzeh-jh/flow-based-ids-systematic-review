@@ -1,0 +1,12 @@
+{
+  "raw_discovery_rows": 1500,
+  "unique_deduplicated_records": 1293,
+  "doi_keyed_unique_records": 1266,
+  "records_without_doi": 28,
+  "unique_fallback_groups": 27,
+  "duplicate_groups": 146,
+  "duplicate_groups_doi": 145,
+  "duplicate_rows_in_doi_groups": 351,
+  "fallback_duplicate_groups": 1,
+  "note": "Discovery-level deduplication only. No title/abstract screening, eligibility decision, or final PRISMA count is implied."
+}
