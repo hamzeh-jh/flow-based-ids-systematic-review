@@ -29,6 +29,8 @@ START = "2019-01-01"
 END = "2026-12-30"
 OPENALEX_KEY = os.getenv("OPENALEX_API_KEY", "").strip()
 CROSSREF_MAILTO = os.getenv("CROSSREF_MAILTO", "").strip()
+MAX_OPENALEX_PAGES = 5  # relevance-ranked discovery cap per query; not exhaustive
+MAX_CROSSREF_PAGES = 3  # relevance-ranked discovery cap per query; not exhaustive
 
 QUERY_FAMILIES = [
     ("netflow_ids", '"NetFlow" intrusion detection'),
@@ -126,7 +128,7 @@ def harvest_openalex(log_rows, master_rows):
                 "retrieved_utc": datetime.now(timezone.utc).isoformat(),
                 "raw_file": str(raw_path.relative_to(ROOT)),
             })
-            cursor = (data.get("meta") or {}).get("next_cursor")
+            cursor = (data.get("meta") or {}).get("next_cursor") if page < MAX_OPENALEX_PAGES else None
             if data.get("results"):
                 time.sleep(0.15)
 
@@ -204,7 +206,7 @@ def harvest_crossref(log_rows, master_rows):
                 "retrieved_utc": datetime.now(timezone.utc).isoformat(),
                 "raw_file": str(raw_path.relative_to(ROOT)),
             })
-            cursor = message.get("next-cursor")
+            cursor = message.get("next-cursor") if page < MAX_CROSSREF_PAGES else None
             if items:
                 time.sleep(1.0)
 
