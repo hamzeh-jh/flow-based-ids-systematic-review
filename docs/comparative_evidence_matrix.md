@@ -29,6 +29,7 @@
 ## Study records
 
 - `data/studies/KOMISAREK-2021-netflow-feature-processing.md`\n- `data/studies/SARHAN-2021-feature-analysis.md`
+- `data/studies/SARHAN-2022-standard-features-shap.md`
 - `data/studies/HATHANH-2026-TANIDS.md`
 - `data/studies/SCHRAVEN-2026-MAWIFLOW.md`\n- `data/studies/AWAD-2022-nf-ton-iot-v2.md`
 
