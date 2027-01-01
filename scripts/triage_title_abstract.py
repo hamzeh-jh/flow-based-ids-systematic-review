@@ -61,8 +61,8 @@ def main():
             status = "Maybe — inspect abstract"
             rationale = "Only one broad relevance signal detected; inspect title, abstract and input representation."
         else:
-            status = "Low-priority / likely exclude"
-            rationale = "No clear flow, network-security task, or review-theme signal in retrieved title/abstract; human confirmation required."
+            status = "Low-priority — human check before exclusion"
+            rationale = "No clear flow, network-security task, or review-theme signal in retrieved title/abstract; low priority only, never an automatic exclusion."
         if not year_ok:
             rationale += " Publication year is missing or outside 2019–2026; verify version/date and apply eligibility criteria."
 
