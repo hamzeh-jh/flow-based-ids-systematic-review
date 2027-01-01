@@ -34,12 +34,17 @@
 | Cross-Dataset Evaluation of 1D-CNN and LSTM Architectures for Robust NIDS (IEEE, 2026; DOI 10.1109/TENSYMP68909.2026.11704085) | Hold / metadata and flow provenance | Public IEEE abstract reports NF-ToN-IoT to NF-BoT-IoT cross-dataset testing, but complete author metadata and full methods need verification. | Obtain full paper and author metadata; audit train/test transfer direction, preprocessing fit, and whether both datasets are NetFlow records. |
 | E-FGAD: Privacy-Based Edge-Centric Federated Graph Learning for IoT IDS (IEEE Access, 2026; DOI 10.1109/ACCESS.2026.3710536) | Hold / flow-level eligibility | Public IEEE abstract references NF-BoT-IoT-v3 and NF-ToN-IoT-v3, but the exact flow-level experimental unit and graph construction need confirmation. | Inspect complete paper, dataset provenance, client partitioning and graph/node split leakage risks. |
 
+
+| Wasswa, Abbass & Lynar, ResDNViT (Expert Systems with Applications, 2025; DOI 10.1016/j.eswa.2025.127504) | Provisional include | Publisher full text explicitly reshapes NetFlow features into 2D matrices/patches for ViT plus residual dense classification; evaluates CICIDS2017_improved, Bot-IoT, CICIoT2022 and N-BaIoT, including held-out device-category testing. | Extract feature ordering/image construction, normalization, split units, class distributions and whether device-disjoint evaluation is independent of training. |
+| Adabara et al., Trustworthy and ethical IDS for healthcare IoMT (Scientific Reports, 2026; DOI 10.1038/s41598-026-55707-2) | Provisional include | Full text describes CIC-IoMT 2024 WiFi/MQTT flow records with 45 numeric features, plus CSE-CIC-IDS2018 as external domain-shift stress test; includes temporal replay and governance metrics. | Audit subset sampling, training/test separation, feature scaler reuse, domain-shift sampling, flow label mapping and distinguish offline simulation from live deployment evidence. |
+| Liu, Tang & Yang, Predicting Network Attacks with CNN by Constructing Images from NetFlow Data (IEEE BigDataSecurity, 2019; DOI 10.1109/BigDataSecurity-HPSC-IDS.2019.00022) | Provisional include | Author publication record confirms VAST 2013 NetFlow data transformed into NetFlow images using feature-correlation analysis and surrounding-correlation (SC) matrices, then classified with CNN; reported accuracy 95.86%. | Obtain proceedings full text; extract sample size, class distribution, train/test protocol, image construction, feature leakage risk and all class-wise metrics. |
+
 ## Preliminary disposition
 
-- **Unique provisional includes:** 16 candidates (excluding the already-recorded Time Matters paper).
+- **Unique provisional includes:** 19 candidates (excluding the already-recorded Time Matters paper).
 - **Hold pending full-text provenance/metadata:** 7 candidates (feature selection/normalization; Talukder; Bag2image; eX-NIDS; FSG-NID; Cross-Dataset 1D-CNN/LSTM; E-FGAD).
 - **Already represented duplicate:** 1 candidate (Time Matters); do not count it again.
-- These categories account for 24 public-candidate rows at this triage stage; they are not the final review inclusion count.
+- These categories account for 27 public-candidate rows at this triage stage; they are not the final review inclusion count.
 - **Not yet a final included-study count:** the above dispositions are candidate-level triage, not the PRISMA included set. Formal database exports, deduplication, full-text eligibility and extraction remain outstanding.
 
 ## Screening cautions
