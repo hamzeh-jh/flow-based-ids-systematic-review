@@ -21,6 +21,8 @@
 5. **Mitigation strategies require careful interpretation.** Mixed-domain training and limited-label fine-tuning can help, but benefits depend on model and transfer direction; temporal training-window recommendations are benchmark-specific.
 6. **Feature-selection results can be inflated by identifier shortcuts.** Awad et al. retain IPv4 addresses after integer conversion; until IP-ablation and leakage-safe split experiments are available, their near-perfect aggregate scores should be interpreted cautiously.\n7. **Reporting quality affects confidence.** Single-run experiments without uncertainty estimates and unclear preprocessing order should be treated as evidence limitations, not automatically as proven leakage.
 
+7. **Cross-domain evidence exposes hidden benchmark dependence.** Layeghy and Portmann compare source-to-target NetFlow evaluation and report asymmetric transfer; the detailed preprint's numerical decay values remain provisional until reconciled with the eight-model journal version.
+
 ## Evidence boundaries
 
 - Do not compare accuracy/F1 values across studies as if tasks, labels, datasets, and splits were identical.
@@ -35,6 +37,7 @@
 - `data/studies/SARHAN-2022-standard-features-shap.md`
 - `data/studies/HATHANH-2026-TANIDS.md`
 - `data/studies/SCHRAVEN-2026-MAWIFLOW.md`\n- `data/studies/AWAD-2022-nf-ton-iot-v2.md`
+- `data/studies/LAYEGHY-2023-explainable-cross-domain.md`
 
 ## Remaining work
 
