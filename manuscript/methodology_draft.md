@@ -25,7 +25,7 @@ The scope includes NetFlow, IPFIX and comparable flow-level representations. Flo
 
 ## 3.3. Information sources and search strategy
 
-The principal bibliographic sources are IEEE Xplore, ScienceDirect, SpringerLink, Scopus and Web of Science. Google Scholar is used only as a supplementary discovery and citation-chasing source; its results are recorded separately and are not treated as equivalent to the subscription bibliographic databases.
+Because institutional access to Scopus and Web of Science is unavailable, these two subscription databases will not be represented as searched. The access-independent bibliographic discovery sources are OpenAlex Works API and Crossref REST API, supplemented by publisher-native public search on IEEE Xplore, ScienceDirect and SpringerLink. Google Scholar and backward/forward citation searching are supplementary discovery methods. OpenAlex and Crossref overlap substantially and are metadata indexes rather than substitutes for Scopus or Web of Science; their source-specific yields will be recorded separately and deduplicated before screening. For this current work session, publisher-native records and public indexed search results have been inspected; the direct OpenAlex/Crossref API harvest remains a separate execution task and must not be marked complete until raw API responses, exact request URLs, pagination and counts are saved.
 
 The target publication window is 1 January 2019 through 30 December 2026. Earlier publications may be cited for foundational context but are not included in the in-scope study count. The search strategy combines three concept groups: flow-based traffic terminology, intrusion/anomaly detection terminology, and feature/data/evaluation reliability terminology. The core Boolean query is:
 
