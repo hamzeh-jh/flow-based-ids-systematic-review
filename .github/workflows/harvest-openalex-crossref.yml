@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - "scripts/harvest_openalex_crossref.py"
+      - "scripts/deduplicate_bibliographic_records.py"
       - ".github/workflows/harvest-openalex-crossref.yml"
 
 permissions:
@@ -32,6 +33,9 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
         run: python scripts/harvest_openalex_crossref.py
+
+      - name: Deduplicate bibliographic discovery records
+        run: python scripts/deduplicate_bibliographic_records.py
 
       - name: Commit raw API records and logs
         run: |
