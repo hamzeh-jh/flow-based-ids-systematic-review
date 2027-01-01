@@ -31,15 +31,7 @@
 
 The following citations occur in draft text or the evidence matrix but do not yet have a fully verified, final-form bibliographic record in this register. Do not treat the short labels below as final references:
 
-- Bakhtiar et al. (2026), DOI: 10.1007/s44163-026-02868-8 — verify full author list, exact title, journal, volume/article number and publication date.
-- Bilal et al. (2026), DOI: 10.1109/TDSC.2026.3664110 — verify full title, author list, volume/pages and version-of-record details.
-- Ha Thanh (2026), DOI: 10.1371/journal.pone.0346801 — verify complete author list and exact title from PLOS.
 - Layeghy & Portmann (2023), *Computers & Electrical Engineering*, 108, 108692 — add and verify DOI and complete author metadata; distinguish journal version from preprint.
-- Liu et al. (2022), DOI: 10.1109/CNS56114.2022.9947235 — verify complete author list, proceedings title and pages.
-- Luay et al. (2026), DOI: 10.1109/ACCESS.2026.3688204 — verify complete author list, exact title and pages.
-- Schraven, Windmann, & Niggemann (2026), DOI: 10.5220/0014463900004061 — verify exact proceedings title, author initials and page range.
-- Talpini et al. (2024), DOI: 10.1007/s40860-024-00238-8 — verify exact title, full author list, journal and pages.
-- Xu et al. (2024), DOI: 10.1016/j.comnet.2024.110495 — verify exact title and full author list.
 - Sarhan et al. (2021), arXiv:2108.12732 — classify as preprint unless a peer-reviewed version is confirmed; do not confuse it with the distinct retracted 2024 article.
 - Liu et al. and Engelen et al. address overlapping CICIDS2017 data-quality concerns; cite as distinct publications but do not imply independent replication of the same underlying audit unless demonstrated.
 
@@ -74,6 +66,24 @@ The following citations occur in draft text or the evidence matrix but do not ye
 17. Layeghy, S., & Portmann, M. (2023). On Generalisability of Machine Learning-Based Network Intrusion Detection Systems. *Computers & Electrical Engineering, 108*, 108692. The journal DOI should be confirmed from the version-of-record page before final submission.
 
 **Verification notes:** Publisher/official metadata were checked for Bakhtiar, Bilal, Ha Thanh, Liu, Luay, Schraven, Talpini, Xu, Camacho and Roponena. Layeghy & Portmann's journal metadata is corroborated by the journal record and arXiv preprint, but the DOI is not asserted here without a direct publisher confirmation.
+
+
+## G. Additional verified references used in the citation-alignment pass
+
+18. Choi, D., Rheey, J., & Park, H. (2025). Attack-specific feature analysis framework for NetFlow IoT datasets. *Computers & Security, 157*, 104536. https://doi.org/10.1016/j.cose.2025.104536
+
+19. Uddin, M. B., Arefin, M. S., & Hussain, M. M. (2026). BigFlow-NIDS: A large-scale dataset for network intrusion detection in big data environment. *Data in Brief, 65*, 112530. https://doi.org/10.1016/j.dib.2026.112530
+
+20. Yang, M., & Liu, C. (2026). XGA-E: An explainability-enhanced graph neural network for network traffic anomaly detection. *Cybersecurity, 9*, 99. https://doi.org/10.1186/s42400-025-00487-x
+
+21. Mondragon, J. C., Branco, P., Jourdan, G.-V., Gutierrez-Rodriguez, A. E., & Biswal, R. R. (2025). Advanced IDS: A comparative study of datasets and machine learning algorithms for network flow-based intrusion detection systems. *Applied Intelligence, 55*(7), 608. https://doi.org/10.1007/s10489-025-06422-4
+
+22. Page, M. J., McKenzie, J. E., Bossuyt, P. M., et al. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. *BMJ, 372*, n71. https://doi.org/10.1136/bmj.n71
+
+23. FPGA-Based VAE Study (2025). FPGA-Based VAE for Unsupervised Intrusion Detection System in Network Flow Features. In *2025 22nd International SoC Design Conference (ISOCC)*. https://doi.org/10.1109/ISOCC66390.2025.11329785  
+    **Status:** IEEE record and DOI verified; complete author list must be transcribed from the full publisher record before final submission. Corporate placeholder is used in BibTeX to avoid inventing author names.
+
+**Citation-alignment note:** Results and Discussion now include author–year citations for the main study-specific claims. A final line-by-line check of every quantitative statement against the full text and page/table locators remains outstanding. The BibTeX file includes a small number of provisional author/title notes; these must be resolved before journal submission.
 
 ## D. Required finalization actions
 
