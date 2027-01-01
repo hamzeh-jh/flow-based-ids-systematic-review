@@ -17,3 +17,10 @@ Record each database search separately, deduplicate exported records, screen tit
 
 ## Reproducibility
 Preserve original database exports, search strings, screening decisions, extraction versions, and change log. Do not upload copyrighted full-text PDFs unless redistribution is explicitly permitted.
+
+
+## Current risk-of-bias worksheet status (2027-01-01)
+A provisional six-domain assessment has been entered for 15 distinct study records (90 domain-level judgments) in `data/risk_of_bias_template.csv`. The judgments are qualitative and domain-specific; no aggregate score is calculated. They are based on the current extracted full-text notes and are not yet final because exact page/table/figure locators and a complete second-pass verification remain pending.
+
+## Reviewer and process transparency
+This review is being conducted by a single author/reviewer. Do not describe title/abstract screening, full-text eligibility, extraction, or risk-of-bias assessment as independently duplicated by two reviewers. Any verification by the same reviewer is a consistency check, not independent inter-rater assessment. Disagreements or ambiguities in source reporting are documented as uncertainty rather than resolved by assumption.
