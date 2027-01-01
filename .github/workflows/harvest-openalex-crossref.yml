@@ -6,6 +6,7 @@ on:
     paths:
       - "scripts/harvest_openalex_crossref.py"
       - "scripts/deduplicate_bibliographic_records.py"
+      - "scripts/triage_title_abstract.py"
       - ".github/workflows/harvest-openalex-crossref.yml"
 
 permissions:
@@ -36,6 +37,9 @@ jobs:
 
       - name: Deduplicate bibliographic discovery records
         run: python scripts/deduplicate_bibliographic_records.py
+
+      - name: Build title and abstract screening queue
+        run: python scripts/triage_title_abstract.py
 
       - name: Commit raw API records and logs
         run: |
