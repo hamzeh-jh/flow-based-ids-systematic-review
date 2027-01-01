@@ -15,6 +15,7 @@ from __future__ import annotations
 import csv
 import json
 import os
+import urllib.error
 import time
 import urllib.parse
 import urllib.request
@@ -69,7 +70,23 @@ def harvest_openalex(log_rows, master_rows):
             if OPENALEX_KEY:
                 params["api_key"] = OPENALEX_KEY
             url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
-            data = get_json(url)
+            try:
+                data = get_json(url)
+            except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
+                log_rows.append({
+                    "source": "OpenAlex",
+                    "query_family": tag,
+                    "exact_query": query,
+                    "date_filter": f"{START} to {END}",
+                    "page": page + 1,
+                    "reported_total_for_query": total_reported,
+                    "records_in_page": 0,
+                    "request_url": url,
+                    "retrieved_utc": datetime.now(timezone.utc).isoformat(),
+                    "raw_file": f"ERROR: {type(exc).__name__}: {exc}",
+                })
+                print(f"OpenAlex unavailable for {tag}: {exc}; continuing with Crossref.")
+                break
             page += 1
             total_reported = data.get("meta", {}).get("count", total_reported)
             raw_path = OUT / f"openalex_{tag}_page{page:03d}.json"
@@ -128,7 +145,23 @@ def harvest_crossref(log_rows, master_rows):
             if CROSSREF_MAILTO:
                 params["mailto"] = CROSSREF_MAILTO
             url = "https://api.crossref.org/works?" + urllib.parse.urlencode(params)
-            data = get_json(url)
+            try:
+                data = get_json(url)
+            except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
+                log_rows.append({
+                    "source": "Crossref",
+                    "query_family": tag,
+                    "exact_query": query,
+                    "date_filter": f"{START} to {END}",
+                    "page": page + 1,
+                    "reported_total_for_query": total_reported,
+                    "records_in_page": 0,
+                    "request_url": url,
+                    "retrieved_utc": datetime.now(timezone.utc).isoformat(),
+                    "raw_file": f"ERROR: {type(exc).__name__}: {exc}",
+                })
+                print(f"Crossref request failed for {tag}: {exc}; continuing.")
+                break
             message = data.get("message", {})
             page += 1
             total_reported = message.get("total-results", total_reported)
@@ -191,9 +224,11 @@ def main():
             writer = csv.DictWriter(f, fieldnames=fields)
             writer.writeheader()
             writer.writerows(log_rows)
-    print(f"Raw pages: {len(log_rows)}")
+    print(f"Search log entries: {len(log_rows)}")
     print(f"Metadata rows before deduplication: {len(master_rows)}")
     print(f"Output directory: {OUT}")
+    if not master_rows:
+        raise SystemExit("No metadata records were harvested. Check API availability and saved error entries in the search log.")
 
 if __name__ == "__main__":
     main()
