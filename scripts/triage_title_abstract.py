@@ -8,17 +8,17 @@ SRC = ROOT / "data/raw_search/deduplicated_candidates.csv"
 OUT = ROOT / "data/raw_search/title_abstract_screening_queue.csv"
 
 FLOW = re.compile(
-    r"\\bnetflow\\b|\\bipfix\\b|\\bcicflowmeter\\b|"
-    r"\\bflow[- ]based\\b|\\bnetwork[- ]flow\\b|"
-    r"\\bflow records?\\b|\\bflow[- ]level\\b|\\bflow[- ]derived\\b|"
-    r"\\bflow features?\\b|\\bflow dataset\\b|"
-    r"\\bnf[-_ ](?:unsw|bot|ton|cse|iot)\\b",
+    r"\bnetflow\b|\bipfix\b|\bcicflowmeter\b|"
+    r"\bflow[- ]based\b|\bnetwork[- ]flow\b|"
+    r"\bflow records?\b|\bflow[- ]level\b|\bflow[- ]derived\b|"
+    r"\bflow features?\b|\bflow dataset\b|"
+    r"\bnf[-_ ](?:unsw|bot|ton|cse|iot)\b",
     re.I,
 )
 SECURITY = re.compile(
-    r"intrusion detection|network intrusion|\\bnids\\b|"
+    r"intrusion detection|network intrusion|\bnids\b|"
     r"attack detection|cyber.?attack detection|anomaly detection|"
-    r"botnet detection|\\bddos\\b|malicious traffic|network threat",
+    r"botnet detection|\bddos\b|malicious traffic|network threat",
     re.I,
 )
 THEME = re.compile(
@@ -32,7 +32,7 @@ THEME = re.compile(
 
 def norm(s):
     s = unicodedata.normalize("NFKC", s or "")
-    return re.sub(r"\\s+", " ", s).strip()
+    return re.sub(r"\s+", " ", s).strip()
 
 def main():
     with SRC.open(encoding="utf-8-sig", newline="") as f:
