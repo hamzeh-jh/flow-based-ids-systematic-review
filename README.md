@@ -36,16 +36,9 @@ The review follows the PRISMA 2020 reporting framework.
 
 ## Review Methodology
 
-The planned literature search covers:
+The review uses the PRISMA 2020 reporting framework. Search sources and their actual access status are reported transparently. Public bibliographic discovery has been performed through bounded OpenAlex and Crossref API retrieval, supplemented by publisher-native searches and citation chasing. Scopus and Web of Science were not searched because institutional access was unavailable; OpenAlex/Crossref are not equivalent substitutes. The current API harvest is a discovery sample, not an exhaustive search or a completed screening dataset.
 
-- IEEE Xplore
-- ScienceDirect
-- SpringerLink
-- Scopus
-- Web of Science
-- Google Scholar (supplementary search)
-
-The review considers research on flow-based intrusion detection, feature engineering, dataset reliability, information leakage, explainability, and generalization.
+Title/abstract machine-assisted triage is used only to prioritize manual review. It does not make final eligibility decisions. The review is conducted by a single author/reviewer; no independent dual-reviewer process is claimed.
 
 ## Main Review Dimensions
 
@@ -58,16 +51,17 @@ The review considers research on flow-based intrusion detection, feature enginee
 ## Repository Structure
 
 ```text
-flow-based-ids-systematic-review/
+.
 ├── README.md
+├── Flow_IDS_Systematic_Review_Extraction.xlsx
+├── .github/workflows/          # Reproducible public-API harvest workflow
+├── scripts/                    # API harvesting, deduplication, triage
 ├── data/
-│   ├── study_extraction_template.csv
-│   ├── risk_of_bias_template.csv
-│   ├── search_log_template.csv
-│   └── screening_log_template.csv
-├── docs/
-│   └── extraction_protocol.md
-└── Flow_IDS_Systematic_Review_Extraction.xlsx
+│   ├── raw_search/              # Raw API pages, logs, deduplicated records, triage queue
+│   ├── studies/                 # Study-level evidence notes
+│   └── *_template.csv           # Canonical screening/extraction/risk templates
+├── docs/                        # Search, eligibility, PRISMA, synthesis, audit protocols
+└── manuscript/                  # Draft manuscript, references, citation audit
 ```
 
 ## Research Transparency
