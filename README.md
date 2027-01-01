@@ -89,6 +89,3 @@ A versioned research release and DOI will be considered after the underlying res
 ## License
 
 The repository license will be selected before the first formal research release.
-
-## License
-A repository license will be specified when the reuse conditions for the research materials have been finalized.
