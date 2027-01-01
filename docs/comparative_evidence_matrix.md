@@ -49,3 +49,11 @@
 ## Remaining work
 
 Continue full-text verification and extraction for the remaining eligible candidate studies, then finalize the domain-wise risk-of-bias synthesis. PRISMA counts remain unassigned until full database exports and screening are complete.
+
+
+| Luay et al. (2025; arXiv v3, 2026) | NF3 derivatives of UNSW-NB15, CSE-CIC-IDS2018, ToN-IoT, BoT-IoT; descriptive dataset/temporal analysis | Adds flow start/end timestamps and directional IAT statistics; common NetFlow schema | Publishes four enriched datasets; reports flow-duration, IAT, per-minute traffic, categorical-field and spectrogram analyses | No predictive IDS evaluation or temporal holdout; identifiers remain in schema; labels matched via timestamp + 5-tuple; 53-feature table vs 57-field extraction discrepancy; inherits benchmark/testbed limitations |
+
+### Additional temporal-dataset evidence — Luay et al.
+The full-text extraction is stored in `data/studies/LUAY-2025-NF3-temporal-analysis.md`. NF3 adds flow timing and directional IAT summaries to four common-format benchmark derivatives. Its contribution is temporal dataset enrichment and descriptive analysis, not evidence of improved classifier performance: the authors explicitly do not train/evaluate an IDS model. The reported NF3-BoT-IoT distribution is 99.7% malicious and 0.3% benign. The paper states that labels are matched using timestamps and 5-tuples; this is label provenance, not proof that identifiers were used as predictors. IPs and ports remain in the feature schema and warrant ablation in future leakage-controlled experiments. A discrepancy between the 53 fields enumerated in the feature table and 57 fields stated for the nProbe extraction remains unresolved pending inspection of the released schema.
+
+**Version rule:** arXiv v1–v3 are one study, not separate records. Confirm final publication status and the released feature schema during final eligibility screening.
