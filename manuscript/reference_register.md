@@ -10,7 +10,7 @@
    **Status:** Verified publisher record; journal article.
 
 2. Camacho, J., & Rodríguez-Gómez, R. A. (2025). Data Quality Tools to Enhance a Network Anomaly Detection Benchmark. *Data, 10*(3), 33. https://doi.org/10.3390/data10030033  
-   **Status:** Title/DOI recorded in project evidence matrix; final author and issue metadata still require publisher-page check before submission.
+   **Status:** Publisher metadata verified; extended version of the authors' NOMS 2023 work. Link the versions and avoid double-counting.
 
 3. Engelen, G., Rimmer, V., & Joosen, W. (2021). Troubleshooting an Intrusion Detection Dataset: The CICIDS2017 Case Study. In *2021 IEEE Security and Privacy Workshops (SPW)* (pp. 7–12). IEEE. https://doi.org/10.1109/SPW53761.2021.00009  
    **Status:** Verified indexed conference record; conference paper, not journal article.
@@ -25,7 +25,7 @@
    **Status:** Verified publisher record; peer-reviewed original research article.
 
 7. Sarhan, M., Layeghy, S., & Portmann, M. (2022). Evaluating Standard Feature Sets Towards Increased Generalisability and Explainability of ML-Based Network Intrusion Detection. *Big Data Research, 30*, 100359. https://doi.org/10.1016/j.bdr.2022.100359  
-   **Status:** Title, author order and DOI verified from indexed article record. Confirm final issue metadata from Elsevier before submission.
+   **Status:** Title, author order and DOI verified from indexed article record; retain publisher-version check for final production.
 
 ## B. Citation anchors requiring completion before final manuscript
 
