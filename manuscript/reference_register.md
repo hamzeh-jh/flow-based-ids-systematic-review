@@ -51,6 +51,30 @@ The following citations occur in draft text or the evidence matrix but do not ye
 - Medina-Arco et al. (2023) FQAS precursor and the 2024 *Sensors* extended article must be linked; count the underlying study once unless the review protocol justifies separate experimental units.
 - The 26 records in the repository are an evidence-development inventory, not a final included-study count.
 
+## E. Additional publisher-verified records (2027-01-01)
+
+8. Bakhtiar, S. M. B., Bhuiyan, M. R. I., Sultana, T., Ahmed, M. H. U., & Hasan, M. M. (2026). Prioritizing anomalous NetFlow records in organizational traffic using an Autoencoder with public benchmark validation. *Discover Artificial Intelligence, 6*, 2105. https://doi.org/10.1007/s44163-026-02868-8
+
+9. Bilal, A., Sharif, K., Zhu, L., Li, F., Xu, C., & Karim, M. M. (2026). Evaluation to Integration: Hybrid Feature Selection Framework With Ensemble Machine Learning for Intrusion Detection. *IEEE Transactions on Dependable and Secure Computing, 23*(3), 6362–6377. https://doi.org/10.1109/TDSC.2026.3664110
+
+10. Ha Thanh, D. (2026). A transfer-aware, deployment-oriented evaluation framework for NetFlow-based intrusion detection systems (TAN-IDS). *PLOS ONE, 21*(4), e0346801. https://doi.org/10.1371/journal.pone.0346801
+
+11. Liu, L., Engelen, G., Lynar, T. M., Essam, D., Joosen, W., & Desmet, L. (2022). Error Prevalence in NIDS datasets: A Case Study on CIC-IDS-2017 and CSE-CIC-IDS-2018. In *2022 IEEE Conference on Communications and Network Security (CNS)* (pp. 254–263). IEEE. https://doi.org/10.1109/CNS56114.2022.9947235
+
+12. Luay, M., Layeghy, S., Hosseini Noorbin, S. F., Sarhan, M., Kulatilleke, G. K., Moustafa, N., & Portmann, M. (2026). Time Matters: Temporal NetFlow Features for ML-Based Network Intrusion Detection. *IEEE Access, 14*, 66899–66913. https://doi.org/10.1109/ACCESS.2026.3688204
+
+13. Schraven, J., Windmann, A., & Niggemann, O. (2026). MAWIFlow Benchmark: Realistic Flow-Based Evaluation for Network Intrusion Detection. In *Proceedings of the 12th International Conference on Information Systems Security and Privacy (ICISSP), Volume 1* (pp. 549–556). SciTePress. https://doi.org/10.5220/0014463900004061
+
+14. Talpini, J., Sartori, F., & Savi, M. (2024). Enhancing trustworthiness in ML-based network intrusion detection with uncertainty quantification. *Journal of Reliable Intelligent Environments, 10*(4), 501–520. https://doi.org/10.1007/s40860-024-00238-8
+
+15. Xu, R., Wu, G., Wang, W., Gao, X., He, A., & Zhang, Z. (2024). Applying self-supervised learning to network intrusion detection for network flows with graph neural network. *Computer Networks, 248*, 110495. https://doi.org/10.1016/j.comnet.2024.110495
+
+16. Roponena, E., Poļaka, I., & Grabis, J. (2025). Anomaly detection in netflow traffic: Workflow for dataset preparation and analysis. *Frontiers in Computer Science, 7*, 1676362. https://doi.org/10.3389/fcomp.2025.1676362
+
+17. Layeghy, S., & Portmann, M. (2023). On Generalisability of Machine Learning-Based Network Intrusion Detection Systems. *Computers & Electrical Engineering, 108*, 108692. The journal DOI should be confirmed from the version-of-record page before final submission.
+
+**Verification notes:** Publisher/official metadata were checked for Bakhtiar, Bilal, Ha Thanh, Liu, Luay, Schraven, Talpini, Xu, Camacho and Roponena. Layeghy & Portmann's journal metadata is corroborated by the journal record and arXiv preprint, but the DOI is not asserted here without a direct publisher confirmation.
+
 ## D. Required finalization actions
 
 1. Resolve every author–year citation in all manuscript sections to one unique reference record.
